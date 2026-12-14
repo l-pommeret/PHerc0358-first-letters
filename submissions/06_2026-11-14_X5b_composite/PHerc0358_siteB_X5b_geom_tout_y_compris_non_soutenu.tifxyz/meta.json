@@ -1,0 +1,59 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu",
+ "name": "PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu",
+ "scale": [
+  0.25,
+  0.25
+ ],
+ "voxelsize": 9.362,
+ "scroll_source": "PHerc0358",
+ "volume": "20250821151737",
+ "target_volume": "20250821151737-9.362um-1.2m-113keV-masked.zarr",
+ "coordinate_system": "native XYZ voxels, level 0",
+ "bbox": [
+  [
+   1365.508544921875,
+   2683.193359375,
+   8313.4912109375
+  ],
+  [
+   4832.294921875,
+   5846.3857421875,
+   12513.48046875
+  ]
+ ],
+ "area_cm2": 27.6998,
+ "anatomy_certified": false,
+ "node_ij_to_X5b_chart_px": "y = 4 i + -1376 ; x = 4 j + -1204",
+ "note": "EVERYTHING followed from X5b by the pile follower of fable0358_geom, including measured faces that are NOT supported and parts only carried by the CT layering under contact (lamella not proven). Mesh X5b (fable0358_x5b), bit for bit, plus the parts of the same face followed outwards by the pile follower of fable0358_geom (CT only, no ink input) and SUPPORTED: measured air->papyrus face or joint that is an anchor of a passed ordered return test, or lies nearer than 200 px to X5b or to an anchor, plus the contact bridges of at most 30 px between such faces (positions carried by the CT layering there). Supported does not mean proven: on withheld parts of X5b the measured faces nearer than 200 px fall back on X5b within 2 voxels for 89-92 percent of their points, the faces of cells passing the return test for 66 percent. New part not re-flattened as a whole: chart of the exploration surface of fable0358_deroule moved along its normals.",
+ "audit": {
+  "mesh_nodes": [
+   1644,
+   2051
+  ],
+  "valid_nodes": 2072069,
+  "nodes_old_chart_X5b": 562174,
+  "nodes_new": 680240,
+  "area3d_mm2": 2769.98,
+  "frac_edges_outside_10pct": 0.3142,
+  "frac_edges_outside_20pct": 0.15267,
+  "edge_stretch_rows_q5_50_95": [
+   0.6863,
+   0.9814,
+   1.2018
+  ],
+  "edge_stretch_columns_q5_50_95": [
+   0.6775,
+   0.9859,
+   1.2402
+  ],
+  "new_part_edges_rows_outside_10pct": 0.3446,
+  "new_part_edges_rows_outside_20pct": 0.1396,
+  "new_part_edge_stretch_rows_median": 0.9579,
+  "new_part_edges_columns_outside_10pct": 0.3498,
+  "new_part_edges_columns_outside_20pct": 0.1571,
+  "new_part_edge_stretch_columns_median": 0.9664
+ }
+}

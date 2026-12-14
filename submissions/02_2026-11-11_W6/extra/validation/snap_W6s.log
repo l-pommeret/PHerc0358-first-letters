@@ -1,0 +1,3 @@
+valid px 6797564  interface measured 0.886  open 0.028  peeled 0.858  gap(1-2) 0.463 gap(3-4) 0.150 gap(5-8) 0.111 gap(9-20) 0.135
+hs quantiles [-1.33 -0.66  0.01  0.55  1.06]  dmin-hs quantiles [-4.7  -3.55 -2.01 -0.76  0.26]
+PEEL_DONE keep/W6s

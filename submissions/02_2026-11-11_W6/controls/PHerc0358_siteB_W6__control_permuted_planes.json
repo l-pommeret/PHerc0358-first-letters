@@ -1,0 +1,343 @@
+{
+ "image": "PHerc0358_siteB_W6__control_permuted_planes.png",
+ "mesh": "PHerc0358_siteB_W6.tifxyz",
+ "scroll": "PHerc0358",
+ "volume": "20250821151737",
+ "voxel_um": 9.362,
+ "map": "W6_rv3_o+00_reverse_shuffle.npz",
+ "tone_white_black": [
+  0.2,
+  0.7
+ ],
+ "image_px": [
+  3034,
+  3175
+ ],
+ "window_chart_px_y0_y1_x0_x1": [
+  531,
+  3127,
+  172,
+  2976
+ ],
+ "window_mm": [
+  26.25,
+  24.3
+ ],
+ "panel_origin_px": [
+  170,
+  175
+ ],
+ "bar_px": 1062,
+ "bar_mm_3d": 10.0,
+ "zone": {
+  "vertices_chart_yx": [
+   [
+    1399.0,
+    272.4
+   ],
+   [
+    2924.0,
+    1432.9
+   ],
+   [
+    3027.4,
+    2664.5
+   ],
+   [
+    2778.0,
+    2876.1
+   ],
+   [
+    748.9,
+    2788.0
+   ],
+   [
+    631.5,
+    2410.6
+   ]
+  ],
+  "vertices_xyz": [
+   [
+    2896.9,
+    4379.9,
+    9439.1
+   ],
+   [
+    2035.1,
+    4147.1,
+    10405.5
+   ],
+   [
+    2249.1,
+    3586.4,
+    10897.2
+   ],
+   [
+    2541.0,
+    3493.7,
+    10891.4
+   ],
+   [
+    3883.7,
+    3449.6,
+    9687.5
+   ],
+   [
+    3731.6,
+    3630.3,
+    9376.4
+   ]
+  ],
+  "area3d_cm2": 3.6873,
+  "nominal_cm2": 3.6856,
+  "on_mesh_fraction": 0.97613,
+  "margin_mm": 0.509
+ },
+ "rows": {
+  "1": {
+   "rect_chart_px_y0_y1_x0_x1": [
+    622,
+    1105,
+    1888,
+    2813
+   ]
+  },
+  "2": {
+   "rect_chart_px_y0_y1_x0_x1": [
+    1263,
+    1792,
+    321,
+    2696
+   ]
+  },
+  "3": {
+   "rect_chart_px_y0_y1_x0_x1": [
+    1873,
+    2397,
+    1084,
+    2759
+   ]
+  },
+  "4": {
+   "rect_chart_px_y0_y1_x0_x1": [
+    2566,
+    3050,
+    1360,
+    2900
+   ]
+  }
+ },
+ "signs": [
+  {
+   "n": 1,
+   "row": 1,
+   "box_chart_px": [
+    707,
+    1000,
+    2369,
+    2728
+   ],
+   "height_px": 293,
+   "width_px": 359,
+   "height_mm": 2.78,
+   "width_mm": 3.34,
+   "xyz_centre": [
+    3643,
+    3442,
+    9563
+   ]
+  },
+  {
+   "n": 2,
+   "row": 2,
+   "box_chart_px": [
+    1356,
+    1481,
+    564,
+    893
+   ],
+   "height_px": 125,
+   "width_px": 329,
+   "height_mm": 1.21,
+   "width_mm": 3.06,
+   "xyz_centre": [
+    2602,
+    4315,
+    9137
+   ]
+  },
+  {
+   "n": 3,
+   "row": 2,
+   "box_chart_px": [
+    1357,
+    1532,
+    941,
+    1115
+   ],
+   "height_px": 175,
+   "width_px": 174,
+   "height_mm": 1.6,
+   "width_mm": 1.62,
+   "xyz_centre": [
+    2435,
+    4138,
+    9036
+   ]
+  },
+  {
+   "n": 4,
+   "row": 2,
+   "box_chart_px": [
+    1348,
+    1606,
+    1223,
+    1663
+   ],
+   "height_px": 258,
+   "width_px": 440,
+   "height_mm": 2.37,
+   "width_mm": 4.11,
+   "xyz_centre": [
+    2518,
+    3812,
+    9211
+   ]
+  },
+  {
+   "n": 5,
+   "row": 2,
+   "box_chart_px": [
+    1350,
+    1539,
+    1870,
+    2011
+   ],
+   "height_px": 189,
+   "width_px": 141,
+   "height_mm": 1.77,
+   "width_mm": 1.33,
+   "xyz_centre": [
+    2839,
+    3531,
+    9492
+   ]
+  },
+  {
+   "n": 6,
+   "row": 2,
+   "box_chart_px": [
+    1360,
+    1707,
+    2302,
+    2611
+   ],
+   "height_px": 347,
+   "width_px": 309,
+   "height_mm": 3.28,
+   "width_mm": 2.92,
+   "xyz_centre": [
+    3095,
+    3354,
+    9891
+   ]
+  },
+  {
+   "n": 7,
+   "row": 3,
+   "box_chart_px": [
+    2016,
+    2312,
+    1169,
+    1284
+   ],
+   "height_px": 296,
+   "width_px": 115,
+   "height_mm": 2.73,
+   "width_mm": 1.1,
+   "xyz_centre": [
+    2241,
+    4125,
+    9723
+   ]
+  },
+  {
+   "n": 8,
+   "row": 3,
+   "box_chart_px": [
+    1979,
+    2287,
+    1983,
+    2308
+   ],
+   "height_px": 308,
+   "width_px": 325,
+   "height_mm": 2.87,
+   "width_mm": 3.1,
+   "xyz_centre": [
+    2448,
+    3383,
+    10091
+   ]
+  },
+  {
+   "n": 9,
+   "row": 3,
+   "box_chart_px": [
+    1958,
+    2287,
+    2420,
+    2674
+   ],
+   "height_px": 329,
+   "width_px": 254,
+   "height_mm": 3.11,
+   "width_mm": 2.39,
+   "xyz_centre": [
+    2706,
+    3368,
+    10369
+   ]
+  },
+  {
+   "n": 10,
+   "row": 4,
+   "box_chart_px": [
+    2661,
+    2965,
+    2318,
+    2671
+   ],
+   "height_px": 304,
+   "width_px": 353,
+   "height_mm": 2.81,
+   "width_mm": 3.32,
+   "xyz_centre": [
+    2256,
+    3386,
+    10704
+   ]
+  },
+  {
+   "n": 11,
+   "row": 4,
+   "box_chart_px": [
+    2651,
+    2867,
+    1445,
+    1533
+   ],
+   "height_px": 216,
+   "width_px": 88,
+   "height_mm": 2.03,
+   "width_mm": 0.83,
+   "xyz_centre": [
+    2164,
+    4057,
+    10324
+   ]
+  }
+ ],
+ "annotation_px_removed_near_ink": 332,
+ "annotation_px_over_ink_gt_0p5": 0
+}

@@ -1,0 +1,34 @@
+bad 8-px cells 2376 | nodes removed (border seams, their rim, what they disconnect) 15812 mm2 22.17 | interior bad nodes left as measured 1347
+{
+ "mesh_nodes": [
+  818,
+  949
+ ],
+ "step_voxels": 4,
+ "valid_nodes": 406507,
+ "quads": 403464,
+ "nominal_mm2": 565.799,
+ "area3d_mm2": 569.495,
+ "edge_stretch_along_rows_q1_5_25_50_75_95_99": [
+  0.9448,
+  0.9713,
+  0.9938,
+  1.0038,
+  1.0145,
+  1.0436,
+  1.0861
+ ],
+ "edge_stretch_along_columns_q1_5_25_50_75_95_99": [
+  0.9453,
+  0.9735,
+  0.9904,
+  0.999,
+  1.0101,
+  1.0409,
+  1.0826
+ ],
+ "frac_edges_outside_20pct": 0.001493,
+ "frac_edges_outside_10pct": 0.008597,
+ "frac_edges_outside_5pct": 0.048262,
+ "nodes_removed_as_not_flattenable_border_seams": 13302
+}

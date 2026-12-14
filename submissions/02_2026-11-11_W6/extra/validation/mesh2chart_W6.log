@@ -1,0 +1,2 @@
+chart from mesh (3, 3269, 3793) valid px 6467602 mm2 566.87
+distance mesh-chart vs snapped positions (voxels): median 0.024 p95 0.111 p99 0.221 max 2.674 | normal dot median 0.9996 min -0.9962

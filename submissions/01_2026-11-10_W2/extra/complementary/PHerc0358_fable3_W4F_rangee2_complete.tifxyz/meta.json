@@ -1,0 +1,56 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "PHerc0358_fable3_W4F_rangee2_complete",
+ "name": "PHerc0358_fable3_W4F_rangee2_complete",
+ "scale": [
+  0.125,
+  0.125
+ ],
+ "voxelsize": 9.362,
+ "scroll_source": "PHerc0358",
+ "target_volume": "20250821151737-9.362um-1.2m-113keV-masked.zarr",
+ "coordinate_system": "native XYZ level 0",
+ "anatomy_certified": false,
+ "note": "Row 2 of the F1 sheet: flat part of F1, left fold and wall. Reference = trace of the F1 chart + section curve traced in the native CT through the fold, extruded; face re-extracted by peeling (height continuity; surfaces 1+39 lying on the traced line), flattened with flatboi/SLIM, re-snapped to the air->papyrus interface; CT only, no ink input",
+ "audit": {
+  "name": "PHerc0358_fable3_W4F_rangee2_complete",
+  "chart_shape": [
+   673,
+   3505
+  ],
+  "step": 8,
+  "valid_px": 1574482,
+  "support_px": 1052874,
+  "nominal_valid_mm2": 137.99869313120803,
+  "nominal_support_mm2": 92.28129380445601,
+  "area3d_valid_mm2": 136.38462829589844,
+  "stretch_rows_q_1_5_25_50_75_95_99": [
+   0.8951960116624832,
+   0.9682932645082474,
+   0.9950591027736664,
+   1.0002688765525818,
+   1.0068729519844055,
+   1.036295622587204,
+   1.1063703179359432
+  ],
+  "stretch_cols_q_1_5_25_50_75_95_99": [
+   0.8053364372253418,
+   0.9326819658279419,
+   0.9885292053222656,
+   1.0030889511108398,
+   1.0196114778518677,
+   1.0828167915344236,
+   1.251260743141174
+  ],
+  "frac_outside_20pct_valid": 0.02228101360009921,
+  "frac_outside_20pct_on_support": 0.014350532869051387,
+  "frac_outside_10pct_on_support": 0.051967922338292706,
+  "shear_deg_q_50_90_99": [
+   0.6620795914800313,
+   2.4842111427730496,
+   15.257168093250943
+  ],
+  "view_not_mirrored_fraction": 1.0
+ }
+}

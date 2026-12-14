@@ -1,0 +1,18 @@
+Cartes de l'étude fable0358_x5b (12 novembre 2026). 1 px = 1 voxel = 9,362 µm. Valeurs uint8 = 255 x réponse du lecteur (0 hors surface ; `valid` donne la surface).
+Noms : rv3_o<prof>_reverse = Reader V3 dans l'ordre lu (p = +, m = -) ; _forward = TÉMOIN, ordre des plans inversé ; _reverse_shuffle = TÉMOIN, plans mélangés ; _r90 = entrée tournée de 90° ;
+cons_rv3tta = moyenne de 0, -2, +2 et r90 (la carte de l'image) ; cons_rv3tta_FORWARD = la même moyenne en ordre inversé (témoin) ; min5_rv3 = minimum de -4 à +4 ; tube / u3d / trace = autres lecteurs gelés ; geo4 = moyenne géométrique de quatre lecteurs.
+
+PHerc0358_X5b_reader_maps_whole_chart_uint8.npz : toute la carte de X5b (3881 x 5413 px), pile rendue depuis le maillage X5b seul.
+PHerc0358_X5b_sign6_window_..._uint8.npz : fenêtre du signe 6 ; S6_* = Reader V3 de -16 à +16 voxels autour de X5b et ses témoins ; VC25_* = pile de 25 plans rendue par l'outil officiel vc_render_tifxyz puis lue.
+PHerc0358_X5b_masks.npz : zone (octogone recalculé), marques des signes (hard = > 0,5 ; soft = halo > 0,42), interface mesurée (support), branche (src : 1 branche basse, 2 flanc).
+PHerc0358_followed_face_depth_relative_to_X5_whole_chart.npz : repère de la carte de X5. Profondeur (voxels, positif = sous le maillage) de la face air -> papyrus suivie depuis les douze signes (médiane de 12 graines), écart entre graines, nombre de graines, étiquettes des 71 blocs ; variantes tolérance 0,5 et seuil 85.
+PHerc0358_followed_face_per_seed_thr100_tol07.npz : la même face, graine par graine (h_s01 ... h_s12), et la position des graines.
+PHerc0358_X5b_correction_and_reflattening.npz : écart appliqué le long de la normale (repère de X5), poids, blocs corrigés, baie ; puis, dans le repère de X5b : pixel source dans la carte de X5 (dx, dy), nœuds ré-aplanis et nœuds tenus.
+PHerc0358_EXPLORATION_..._uint8.npz : VARIANTE D'EXPLORATION, PAS X5b : X5 lue sur la face suivie dans dix-neuf blocs candidats (dont quinze non corrigés dans X5b), sans ré-aplanissement ; `changed` = pixels concernés. À ne pas citer comme une lecture de la surface de la soumission.
+PHerc0358_EXPLORATION2_all_71_blocks_..._uint8.npz : VARIANTE D'EXPLORATION n° 2, NI X5b NI X5c : X5 lue sur la face suivie dans les 71 blocs où elle s'écarte du maillage de plus de 3 voxels (sans ré-aplanissement) ; `changed` = pixels concernés ; PHerc0358_EXPLORATION2_shift_applied.npz = écart appliqué. Dans plusieurs de ces blocs la face suivie est celle d'un autre feuillet : à ne pas citer comme une lecture de F1.
+
+--- X5c ---
+PHerc0358_X5c_reader_maps_whole_chart_uint8.npz : toute la carte de X5c, mêmes noms de cartes que pour X5b ; pile rendue depuis le maillage X5c seul (identique à celle de X5b hors des parties nouvelles).
+PHerc0358_X5c_mark_row2_left_window_..._uint8.npz : fenêtre de la marque du début de la rangée 2 ; M13_* = Reader V3 de -16 à +16 voxels autour de X5c, ses témoins et trois autres lecteurs ; M13b_* = la même fenêtre sur X5b (-16 à +16 ; o-12 = niveau du sommet de la crête vu de l'ancienne surface) ; VC25_* = pile de 25 plans rendue par vc_render_tifxyz sur X5c puis lue.
+PHerc0358_X5c_correction_and_reflattening.npz, PHerc0358_X5c_masks.npz : comme pour X5b ; new_part_nodes = nœuds des parties nouvelles (les autres nœuds sont ceux de X5b au bit près).
+PHerc0358_X5b_sign6_edge_of_hole_test_....npz : test du bord de trou au signe 6 sur X5b : `void` = lecture de X5b tel quel (moyenne de 3 passes), `filled` = la même avec les trous et une bande de 70 px au-delà du bord remplis par le CT réel, `fill` = pixels remplis.

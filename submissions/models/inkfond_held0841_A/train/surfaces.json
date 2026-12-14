@@ -1,0 +1,79 @@
+{
+  "1447_w058": {
+    "shape": [
+      24,
+      4512,
+      8184
+    ],
+    "center": 12,
+    "raw_sha": "2bf042d693ce405adf56bebd000b2778a1714eb416dd8533cdb61fa41942b8b5",
+    "label_sha": "96a5e8739ccc5abb2ac182771038d13240f694db621d7bddb9ab231b3a9f3057",
+    "valid_sha": "308a612b28d5417aac9c290ebccb14edb0af5c5951faa045580e80eaaca8f722",
+    "positive": 935905,
+    "negative": 2924110
+  },
+  "1447_w060": {
+    "shape": [
+      24,
+      4536,
+      8488
+    ],
+    "center": 12,
+    "raw_sha": "fec864685ae8f96c82421495c1a33923eb29a9034429445da68e81d989f06bab",
+    "label_sha": "c82c5def93541f02135acb60c1d0dbf3b782d34d9d31dd0022128a66871463ac",
+    "valid_sha": "d7c8d2e5e449449bcdbe3e4637a685d6942dd28df62b457958dcf9ca569b513b",
+    "positive": 841460,
+    "negative": 2389625
+  },
+  "0841_w00": {
+    "shape": [
+      28,
+      4220,
+      4760
+    ],
+    "center": 14,
+    "raw_sha": "d77d94f6c9396c9eb6e4741d6f1a912fe30ef32099a57e8cc852a4e36f1a2414",
+    "label_sha": "7d57e848c27901ee2cb05c30d5d892db537aedeaf546faf8a718b258debf828e",
+    "valid_sha": "659c6a652343d8418b2883dd9060ce5f703d241ae1e90688c984e7b05ae3aa64",
+    "positive": 405370,
+    "negative": 13805100,
+    "public_surface_volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/segments/20260220213127-w00/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr",
+    "segment": "20260220213127-w00",
+    "missing_chunks": 303,
+    "public_label_group": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/segments/20260220213127-w00/ink-labels/2.403um-volume-20260319124803/20260918/"
+  },
+  "0841_ag144": {
+    "shape": [
+      28,
+      4640,
+      4720
+    ],
+    "center": 14,
+    "raw_sha": "bfc561b5eeb50f69480ac0aa3c6f9eb70210239616c844cf32e59c46410fb06a",
+    "label_sha": "465606f949b0ccfe75084c44e7544bd5a92f3e3e5aef555e57afedc81d269069",
+    "valid_sha": "457cf06eaef5e7573391e7626853489a053506347b8ad8cef25a0236f5ad21ab",
+    "positive": 318748,
+    "negative": 13943800,
+    "public_surface_volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/segments/20260220214732-auto_grown_20260220144552896/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr",
+    "segment": "20260220214732-auto_grown_20260220144552896",
+    "missing_chunks": 413,
+    "public_label_group": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/segments/20260220214732-auto_grown_20260220144552896/ink-labels/2.403um-volume-20260319124803/20260918/"
+  },
+  "0841_ag174": {
+    "shape": [
+      28,
+      3760,
+      4900
+    ],
+    "center": 14,
+    "raw_sha": "0262a91ff4f72a8e4279fe5fd8fb1981496780336518267925400da2f42f339e",
+    "label_sha": "412a67588464e889a2b850094e4c138461c26c6ee7e243f10d20b4878a2f179f",
+    "valid_sha": "96ad6f0182a84ff971dac509a6ca5d04f48670ec63306e6f72bccd7e730d638e",
+    "positive": 293814,
+    "negative": 13317438,
+    "public_surface_volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/segments/20260221022814-auto_grown_20260220174252405/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr",
+    "segment": "20260221022814-auto_grown_20260220174252405",
+    "missing_chunks": 272,
+    "public_label_group": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/segments/20260221022814-auto_grown_20260220174252405/ink-labels/2.403um-volume-20260319124803/20260918/"
+  }
+}

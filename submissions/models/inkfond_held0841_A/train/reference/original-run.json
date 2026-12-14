@@ -1,0 +1,38 @@
+{
+  "plan": {
+    "time": 1794255961.0683985,
+    "seed": 3581109,
+    "held": "0841",
+    "arm": "A",
+    "names": [
+      "1447_w058",
+      "1447_w060"
+    ],
+    "source_shas": [
+      "2bf042d693ce405adf56bebd000b2778a1714eb416dd8533cdb61fa41942b8b5",
+      "fec864685ae8f96c82421495c1a33923eb29a9034429445da68e81d989f06bab"
+    ],
+    "steps": 1500,
+    "origins": [
+      {
+        "pos": 690,
+        "neg": 72
+      },
+      {
+        "pos": 560,
+        "neg": 21
+      }
+    ],
+    "base_sha": "ea405417450abd8ace1b8ff79ebce3adb646c5e48ab95da46844d77efe984d8a",
+    "loss": "BCE(.25+.5y); B additionally .1 MSE logits against frozen source teacher only on unlabelled pixels, under strong domain augmentation; D shifted labels"
+  },
+  "completion": {
+    "time": 1794256557.1161544,
+    "held": "0841",
+    "arm": "A",
+    "steps": 1500,
+    "seconds": 596.0477743148804,
+    "sha256": "0d595490692be9b3d0f3a512e5d96f3784e8ce43e5b0ed91ba1020315f07dc6f",
+    "reload_max_logit_error": 0.0
+  }
+}

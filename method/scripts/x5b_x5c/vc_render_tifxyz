@@ -1,0 +1,95 @@
+#!/usr/bin/python3
+"""Run an extracted VC3D tool with its bundled loader and isolated settings."""
+import os
+from pathlib import Path
+import resource
+import sys
+
+ROOT = Path('/people/pommeret/vesuvius/vc3d')
+sys.path.insert(0, str(ROOT / 'libexec'))
+
+tool = Path(sys.argv[0]).name
+args = sys.argv[1:]
+if tool == 'vc':
+    if not args or args[0] in ('list', '--list'):
+        print('\n'.join(sorted(p.name for p in (ROOT / 'squashfs-root/usr/bin').iterdir()
+                              if p.is_file() and os.access(p, os.X_OK))))
+        raise SystemExit(0)
+    tool, *args = args
+if '/' in tool or not (ROOT / 'squashfs-root/usr/bin' / tool).is_file():
+    raise SystemExit('Unknown VC3D tool: ' + tool)
+if tool in ('vc_render_tifxyz', 'vc_fiber_trace_metric') and '--help' not in args and '-h' not in args:
+    cache_flag = '--cache-gb' if tool == 'vc_render_tifxyz' else '--cache-gib'
+    if cache_flag not in args and not any(a.startswith(cache_flag + '=') for a in args):
+        args += [cache_flag, '1' if tool == 'vc_render_tifxyz' else '0.25']
+
+state = Path('/dev/shm/pommeret_fable0358_x5b/vcstate')
+if not state.is_absolute() or not state.resolve().is_relative_to(Path('/dev/shm/pommeret_fable0358_x5b')):
+    raise SystemExit('VC3D_LOCAL_STATE must be inside ' + str(ROOT))
+for directory in ('config', 'cache', 'data', 'state', 'portable-home'):
+    (state / directory).mkdir(parents=True, exist_ok=True)
+scratch = Path('/dev/shm/pommeret_fable0358_x5b/vc')
+for directory in ('tmp', 'runtime'):
+    (scratch / directory).mkdir(parents=True, exist_ok=True)
+(scratch / 'runtime').chmod(0o700)
+(scratch / 'data').mkdir(parents=True, exist_ok=True)
+config = state / 'config'
+import json
+cache = scratch / 'cache' if os.environ.get('VC3D_RAM_CACHE') == '1' else state / 'cache'
+cache.mkdir(parents=True, exist_ok=True)
+(config / 'cache.json').write_text(json.dumps({'version': 1, 'root': str(cache)}))
+ini = config / 'VC3D.ini'
+if not ini.exists():
+    tools = sorted(p.name for p in (ROOT / 'squashfs-root/usr/bin').iterdir()
+                   if p.name != 'VC3D' and p.is_file() and os.access(p, os.X_OK))
+    ini.write_text('[viewer]\nusername=agent-local\nremote_cache_dir=' + str(state / 'cache')
+                   + '\n[project]\nshow_open_data_catalog_on_startup=false\nauto_open=0\n'
+                   + '[perf]\nram_cache_size_gb=1\nremote_cache_max_gib=2\nremote_cache_min_free_gib=20\nrender_cuda=false\n'
+                   + '[viewer_cache]\nsurface_geometry_cache_gb=1\n'
+                   + '[tools]\n' + ''.join(t + '_path=' + str(Path('/people/pommeret/vesuvius/agents/fable0358_x5b/scripts') / t) + '\n' for t in tools))
+# Reapply resource defaults to an existing profile as well. A RAM cache must
+# use the tmpfs free-space floor, rather than the 20-GiB disk default.
+import configparser
+settings = configparser.ConfigParser(interpolation=None, strict=False)
+settings.optionxform = str
+settings.read(ini)
+for section in ('perf', 'viewer_cache', 'tools'):
+    if not settings.has_section(section):
+        settings.add_section(section)
+for key, value in {'ram_cache_size_gb': '1', 'remote_cache_max_gib': '2',
+                   'remote_cache_min_free_gib': '2' if os.environ.get('VC3D_RAM_CACHE') == '1' else '20',
+                   'render_cuda': 'false'}.items():
+    settings.set('perf', key, value)
+settings.set('viewer_cache', 'surface_geometry_cache_gb', '1')
+settings.set('tools', 'flatboi_path', '/people/pommeret/vesuvius/agents/fable0358_x5b/scripts/flatboi')
+with ini.open('w') as settings_file:
+    settings.write(settings_file)
+os.environ.update({
+    'VC3D_CONFIG_DIR': str(config), 'XDG_CONFIG_HOME': str(config),
+    'XDG_CACHE_HOME': str(cache), 'XDG_DATA_HOME': str(scratch / 'data'),
+    'XDG_STATE_HOME': str(state / 'state'), 'XDG_RUNTIME_DIR': str(scratch / 'runtime'),
+    'TMPDIR': str(scratch / 'tmp'), 'VC3D_LOCAL_STATE': str(state),
+    'QT_QPA_PLATFORM': 'offscreen', 'QT_QUICK_BACKEND': 'software',
+    'QT_PLUGIN_PATH': str(ROOT / 'squashfs-root/usr/plugins'),
+    'APPDIR': str(ROOT / 'squashfs-root'),
+    'GCONV_PATH': str(ROOT / 'squashfs-root/usr/lib/gconv'),
+    'OMP_NUM_THREADS': '2', 'OMP_THREAD_LIMIT': '4', 'OPENBLAS_NUM_THREADS': '1',
+    'MKL_NUM_THREADS': '1', 'NUMEXPR_NUM_THREADS': '1',
+    'CUDA_VISIBLE_DEVICES': '', 'PYTHONDONTWRITEBYTECODE': '1',
+    'VC_GRID_CACHE_BYTES': '1610612736', 'VC_GRID_CACHE_ENTRIES': '2048',
+    'PATH': str(ROOT / 'bin') + ':' + os.environ.get('PATH', '/usr/bin:/bin'),
+})
+# --library-path applies to this ELF process, without contaminating host Python,
+# bash, nice or ionice subprocesses with the bundled newer glibc.
+os.environ.pop('LD_LIBRARY_PATH', None)
+os.environ.pop('LD_PRELOAD', None)
+available = sorted(os.sched_getaffinity(0))
+os.sched_setaffinity(0, available[:4])
+resource.setrlimit(resource.RLIMIT_CORE, (0, 0))
+resource.setrlimit(resource.RLIMIT_AS, (14 * 1024**3, 14 * 1024**3))
+libdir = ROOT / 'squashfs-root/usr/lib'
+command = [str(libdir / 'ld-linux-x86-64.so.2'), '--library-path', str(libdir)]
+if tool == 'VC3D':
+    command += ['--preload', str(ROOT / 'lib/local_qt_home.so') + ':' + str(ROOT / 'lib/graceful_quit.so')]
+command += [str(ROOT / 'squashfs-root/usr/bin' / tool), *args]
+os.execv(command[0], command)

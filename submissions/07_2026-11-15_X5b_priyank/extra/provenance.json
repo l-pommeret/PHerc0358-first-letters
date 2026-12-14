@@ -1,0 +1,62 @@
+[
+ {
+  "file": "F1_style_priyank.jpg",
+  "origin": "outputs/priyank_F1/F1_style_priyank.jpg",
+  "origin_mtime": "2026-11-15 11:27:21",
+  "sha256": "6bb9e0026530325f66245cc8b332a4588e721eabc0683195658443be869d2b0e"
+ },
+ {
+  "file": "PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz/meta.json",
+  "origin": "outputs/fable0358_geom/surfaces/PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz/meta.json",
+  "origin_mtime": "2026-11-12 19:22:35",
+  "sha256": "efdcea6d7751f1c27dc5457013df9b6104ab3efeae40c93938f4d37aace436dc"
+ },
+ {
+  "file": "PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz/x.tif",
+  "origin": "outputs/fable0358_geom/surfaces/PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz/x.tif",
+  "origin_mtime": "2026-11-12 19:22:35",
+  "sha256": "ce7b86244026abae25a207f0c0c2630fdf1a0d678e1ae1bc2bc881dc30d46cfd"
+ },
+ {
+  "file": "PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz/y.tif",
+  "origin": "outputs/fable0358_geom/surfaces/PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz/y.tif",
+  "origin_mtime": "2026-11-12 19:22:35",
+  "sha256": "9b86433675c26645d430b905c274c7addfece1596150284ab87a2e27ada1c136"
+ },
+ {
+  "file": "PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz/z.tif",
+  "origin": "outputs/fable0358_geom/surfaces/PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz/z.tif",
+  "origin_mtime": "2026-11-12 19:22:35",
+  "sha256": "22663be8f63db74eb371d8bcb64dc6a4cedff64be719c52ecac0d3658b4e7c47"
+ },
+ {
+  "file": "controls/F1_style_priyank_temoin_inverse.jpg",
+  "origin": "outputs/priyank_F1/F1_style_priyank_temoin_inverse.jpg",
+  "origin_mtime": "2026-11-15 11:27:23",
+  "sha256": "b76fcc3af7171edb3e7d97a56fef16d399854d94bc226746fee1bc0afab82bb2"
+ },
+ {
+  "file": "extra/regen/run.log",
+  "origin": "outputs/priyank_F1/run.log",
+  "origin_mtime": "2026-11-15 11:26:57",
+  "sha256": "9b5b667608e520bd5b02b6d61addba9af4cf0eabbd6c657b9df47bd4365dcdfa"
+ },
+ {
+  "file": "extra/regen/run_priyank.sh",
+  "origin": "outputs/priyank_F1/run_priyank.sh",
+  "origin_mtime": "2026-11-15 11:20:44",
+  "sha256": "c5aaf611e4729dce951ca4509682d0352bf655f7fff45a024d5415944a834523"
+ },
+ {
+  "file": "extra/regen/style_priyank.py",
+  "origin": "outputs/priyank_F1/style_priyank.py",
+  "origin_mtime": "2026-11-15 11:26:01",
+  "sha256": "a8ae8a08ca7b333d41ce8a1c67d4a52fbc616578ae6fa181e39e0755089b0ac6"
+ },
+ {
+  "file": "F1_style_priyank_lettres.jpg",
+  "origin": "outputs/priyank_F1/F1_style_priyank_lettres.jpg",
+  "origin_mtime": "2026-11-15 11:27:22",
+  "sha256": "58c45e07980d5ba41929faa776922cb51dbb66f4fbf031abf3430e7c8100065b"
+ }
+]

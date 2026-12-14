@@ -1,0 +1,56 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "PHerc0358_fable_gauche_W2",
+ "name": "PHerc0358_fable_gauche_W2",
+ "scale": [
+  0.125,
+  0.125
+ ],
+ "voxelsize": 9.362,
+ "scroll_source": "PHerc0358",
+ "target_volume": "20250821151737-9.362um-1.2m-113keV-masked.zarr",
+ "coordinate_system": "native XYZ level 0",
+ "anatomy_certified": false,
+ "note": "air->papyrus face of the site-B sheet (F1 of study 2) re-traced through the left fold: guide chart from cross-section curves, height-continuous peel from the seed, flatboi/SLIM flattening, rotated so that the rows are horizontal; CT only, no ink input",
+ "audit": {
+  "name": "PHerc0358_fable_gauche_W2",
+  "chart_shape": [
+   3272,
+   3793
+  ],
+  "step": 8,
+  "valid_px": 6065907,
+  "support_px": 3771632,
+  "nominal_valid_mm2": 531.658817728908,
+  "nominal_support_mm2": 330.57239585580805,
+  "area3d_valid_mm2": 524.9876708984375,
+  "stretch_rows_q_1_5_25_50_75_95_99": [
+   0.9259239912033081,
+   0.972476351261139,
+   0.993044376373291,
+   1.0009861588478088,
+   1.0113551318645477,
+   1.0466819643974303,
+   1.0981129813194275
+  ],
+  "stretch_cols_q_1_5_25_50_75_95_99": [
+   0.8877031028270721,
+   0.9594953298568726,
+   0.9920724928379059,
+   1.0036743879318237,
+   1.012923777103424,
+   1.034956192970276,
+   1.0923407196998596
+  ],
+  "frac_outside_20pct_valid": 0.004976885370745782,
+  "frac_outside_20pct_on_support": 0.002864260886429072,
+  "frac_outside_10pct_on_support": 0.017185565318574434,
+  "shear_deg_q_50_90_99": [
+   0.838589659733465,
+   3.2183436736865616,
+   11.75717749189364
+  ],
+  "view_not_mirrored_fraction": 0.9999356437236542
+ }
+}

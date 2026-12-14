@@ -1,0 +1,388 @@
+[
+ {
+  "file": "extra/ADDITIONAL_INFO_W6_draft.md",
+  "origin": "outputs/fable0358_finale/soumission_W6/ADDITIONAL_INFO_W6.md",
+  "origin_mtime": "2026-11-11 00:52:16",
+  "sha256": "6970237a7daf596cafbefae0ea6fde1be03ce0883a77f0c9ad47bf1248b85cfe",
+  "note": "link targets updated on 2026-12-01 to the layout of this folder (final/ -> ../, repro/ -> regen/); text unchanged; SHA-256 of the file as written on 2026-11-11: 6b3a0c6eefd52e12e4e5522dbf519181e8f19e7c2814c821bc49b04ef5628781"
+ },
+ {
+  "file": "PHerc0358_siteB_W6.json",
+  "origin": "outputs/fable0358_finale/soumission_W6/final/PHerc0358_siteB_W6.json",
+  "origin_mtime": "2026-11-11 00:49:05",
+  "sha256": "a949a93bc5366bcf6e1dcd5f4c63df11ef3d692f12651fe78d678424f71f8f06"
+ },
+ {
+  "file": "PHerc0358_siteB_W6.png",
+  "origin": "outputs/fable0358_finale/soumission_W6/final/PHerc0358_siteB_W6.png",
+  "origin_mtime": "2026-11-11 00:49:05",
+  "sha256": "ad01c39dead955e337c3b108851050601c4941b94a81ddfa901bc2c5c9c4dbc0"
+ },
+ {
+  "file": "PHerc0358_siteB_W6.tifxyz/meta.json",
+  "origin": "outputs/fable0358_finale/soumission_W6/final/PHerc0358_siteB_W6.tifxyz/meta.json",
+  "origin_mtime": "2026-11-11 00:27:23",
+  "sha256": "593492f1f2d3bfa28294b10f19c913f9ba66ac99a14575492212a959eb1f8545"
+ },
+ {
+  "file": "PHerc0358_siteB_W6.tifxyz/x.tif",
+  "origin": "outputs/fable0358_finale/soumission_W6/final/PHerc0358_siteB_W6.tifxyz/x.tif",
+  "origin_mtime": "2026-11-11 00:27:23",
+  "sha256": "a76574e40994d2e0c42fb56bfe6870c43b566580b1d2ea3b0d3b1a71ebe4614d"
+ },
+ {
+  "file": "PHerc0358_siteB_W6.tifxyz/y.tif",
+  "origin": "outputs/fable0358_finale/soumission_W6/final/PHerc0358_siteB_W6.tifxyz/y.tif",
+  "origin_mtime": "2026-11-11 00:27:23",
+  "sha256": "b5e429ffa6e11597072c826e177f2bfa4c2808eb981a68ceda5b27a971ac9ff0"
+ },
+ {
+  "file": "PHerc0358_siteB_W6.tifxyz/z.tif",
+  "origin": "outputs/fable0358_finale/soumission_W6/final/PHerc0358_siteB_W6.tifxyz/z.tif",
+  "origin_mtime": "2026-11-11 00:27:23",
+  "sha256": "e311cd9be0f595b1c92356a0ec6d868d5a9bcf420776fb24d357344c9fa6f5b1"
+ },
+ {
+  "file": "SHA256SUMS",
+  "origin": "outputs/fable0358_finale/soumission_W6/final/SHA256SUMS",
+  "origin_mtime": "2026-11-11 00:50:03",
+  "sha256": "6c2e32eb19f8216102e26856d25780179679b8efb6ed9ca0acffc3721551301e"
+ },
+ {
+  "file": "controls/PHerc0358_siteB_W6__control_permuted_planes.json",
+  "origin": "outputs/fable0358_finale/soumission_W6/final/controls/PHerc0358_siteB_W6__control_permuted_planes.json",
+  "origin_mtime": "2026-11-11 00:49:42",
+  "sha256": "8a6f453c9d64216bda6a12a71309ee156d8c49ae3b96466ad599956b7682b0e9"
+ },
+ {
+  "file": "controls/PHerc0358_siteB_W6__control_permuted_planes.png",
+  "origin": "outputs/fable0358_finale/soumission_W6/final/controls/PHerc0358_siteB_W6__control_permuted_planes.png",
+  "origin_mtime": "2026-11-11 00:49:42",
+  "sha256": "520bd64d5868a34307ec6f015d677544f4f7109a56ef808e2b2985e1b8bfd494"
+ },
+ {
+  "file": "controls/PHerc0358_siteB_W6__control_reversed_depth_order.json",
+  "origin": "outputs/fable0358_finale/soumission_W6/final/controls/PHerc0358_siteB_W6__control_reversed_depth_order.json",
+  "origin_mtime": "2026-11-11 00:49:21",
+  "sha256": "8525db50cfeb093043fdb2643e704ec35c3cbbfc4b683935f06a64c68f52904b"
+ },
+ {
+  "file": "controls/PHerc0358_siteB_W6__control_reversed_depth_order.png",
+  "origin": "outputs/fable0358_finale/soumission_W6/final/controls/PHerc0358_siteB_W6__control_reversed_depth_order.png",
+  "origin_mtime": "2026-11-11 00:49:21",
+  "sha256": "713621ab2230e8290c2ad5fa617804b6b574a34abe829f11c7cf516d986c7039"
+ },
+ {
+  "file": "controls/PHerc0358_siteB_W6__single_pass.json",
+  "origin": "outputs/fable0358_finale/soumission_W6/final/controls/PHerc0358_siteB_W6__single_pass.json",
+  "origin_mtime": "2026-11-11 00:50:02",
+  "sha256": "2ad4bc4704a68445846e8cb672f5e6de1aeb547d3857deb969939df07050287e"
+ },
+ {
+  "file": "controls/PHerc0358_siteB_W6__single_pass.png",
+  "origin": "outputs/fable0358_finale/soumission_W6/final/controls/PHerc0358_siteB_W6__single_pass.png",
+  "origin_mtime": "2026-11-11 00:50:02",
+  "sha256": "f172cc04a7965a62b5bd49f01e4759ebbd3ddb682b06163a0a1d81a37791a969"
+ },
+ {
+  "file": "extra/regen/METHOD_W6.md",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/METHOD_W6.md",
+  "origin_mtime": "2026-11-11 00:52:16",
+  "sha256": "e4bd87887dbe4afc7093562da7f807b326e9c1d64cc86d12d3f9aec38cf83ac6",
+  "note": "one sentence on absolute paths reworded on 2026-12-01 (machine paths removed); SHA-256 of the file as written on 2026-11-11: 5a233d1c68219d0d51b64115322d909815f5809ef67fd33b41cb9a82821d4f8b"
+ },
+ {
+  "file": "extra/regen/scripts/chain_w6.sh",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/chain_w6.sh",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "73de960ed427fb75e5c0a1e36cf25554a64c8a4a2c2c184f726d7d667ec2bc1f"
+ },
+ {
+  "file": "extra/regen/scripts/consensus.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/consensus.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "1e76f03343647421bb1d1efcf236f4baea5e5c6c7f8756502da460a636e51fb7"
+ },
+ {
+  "file": "extra/regen/scripts/ct.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/ct.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "32779c5212b9268324730084e074255426315b41a92b09f36c2733f18d29ea04"
+ },
+ {
+  "file": "extra/regen/scripts/fastink_local.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/fastink_local.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "30c359de9c525c1fddc41031a85d163a4b8134c473918da0457cae47869d89b5"
+ },
+ {
+  "file": "extra/regen/scripts/fill_W5/chartlib.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/fill_W5/chartlib.py",
+  "origin_mtime": "2026-11-11 00:31:50",
+  "sha256": "a1cb9ec69c2738c1341f151ca5a6a28b48489d6ddc92797cef1da5fabc9b7a3a"
+ },
+ {
+  "file": "extra/regen/scripts/fill_W5/ct.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/fill_W5/ct.py",
+  "origin_mtime": "2026-11-11 00:31:50",
+  "sha256": "3bcfe7a24cfb4dbf89cf9887864b59b445f40d3baa0a5b470c8c36d59f0d824e"
+ },
+ {
+  "file": "extra/regen/scripts/fill_W5/extend.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/fill_W5/extend.py",
+  "origin_mtime": "2026-11-11 00:31:50",
+  "sha256": "e590b4eac3e40c58c7aff0e9a6f5609da861ad0b504c629d7d754c31e47b0693"
+ },
+ {
+  "file": "extra/regen/scripts/fill_W5/peel_stack.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/fill_W5/peel_stack.py",
+  "origin_mtime": "2026-11-11 00:31:50",
+  "sha256": "97f8494a8fd4f55490d57d7f9705749bc22dd77d518fdc626a2072674921bc19"
+ },
+ {
+  "file": "extra/regen/scripts/fill_W5/render_par.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/fill_W5/render_par.py",
+  "origin_mtime": "2026-11-11 00:31:50",
+  "sha256": "ec14f633dd0306d1f879139088b2dacb67479e880f29580109887abc978ef647"
+ },
+ {
+  "file": "extra/regen/scripts/fill_W5/snaplib.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/fill_W5/snaplib.py",
+  "origin_mtime": "2026-11-11 00:31:50",
+  "sha256": "c0302f49d00ce226b0e7b7f76317bd5b200ebe8d219d7155c497835d19d8c2d5"
+ },
+ {
+  "file": "extra/regen/scripts/fill_W5/w5_chain.sh",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/fill_W5/w5_chain.sh",
+  "origin_mtime": "2026-11-11 00:31:50",
+  "sha256": "2697edee27c65c75133817230e63143db4f61b3ac54f71a5c673fd0ca22ad627"
+ },
+ {
+  "file": "extra/regen/scripts/finish.sh",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/finish.sh",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "737886d37eb4220c2dbfd3052fd145881cb218b8b02f74a3212cb8c6dc244544"
+ },
+ {
+  "file": "extra/regen/scripts/gpu_infer.sh",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/gpu_infer.sh",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "bb7f11346daaadb3be3288030d444eb8d20f835448f7ad66f87711c6d9f4dea3"
+ },
+ {
+  "file": "extra/regen/scripts/infer_stack.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/infer_stack.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "7e3d9c5f1360c4c57a11b5313f6b42ec7da9aaf4ad99ce19f4466fa98442a92d"
+ },
+ {
+  "file": "extra/regen/scripts/make_submission_image.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/make_submission_image.py",
+  "origin_mtime": "2026-11-11 00:50:02",
+  "sha256": "ff6a38af372c747723b15636241ff0aeff20ed6d25bce1922037ab7ef406d6ca"
+ },
+ {
+  "file": "extra/regen/scripts/metriclib.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/metriclib.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "9726c41d926750928cb2a364d12edfaa550ca3760371e0c61b6a18fc87c3959a"
+ },
+ {
+  "file": "extra/regen/scripts/mkneutral.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/mkneutral.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "c92fd4ce070960c052cae21a29291a655614c866e18b324c3be1e161fcf4ca57"
+ },
+ {
+  "file": "extra/regen/scripts/mkspecs.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/mkspecs.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "b28c63b719745222e0506c8aa7bbb2beffc663132f2ef0ffc4b078748a90ca0d"
+ },
+ {
+  "file": "extra/regen/scripts/neutral.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/neutral.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "b30b2848ad1f29f3a503ca1de1e76e8e41571e1d37fe209a00c2215acff16599"
+ },
+ {
+  "file": "extra/regen/scripts/peel_stack.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/peel_stack.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "97f8494a8fd4f55490d57d7f9705749bc22dd77d518fdc626a2072674921bc19"
+ },
+ {
+  "file": "extra/regen/scripts/render_par.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/render_par.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "ec14f633dd0306d1f879139088b2dacb67479e880f29580109887abc978ef647"
+ },
+ {
+  "file": "extra/regen/scripts/s1_source_mesh.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/s1_source_mesh.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "979c5a40c2b52a18be7334781320227f44fa03692fe7d194b11aae6ef8ae1dee"
+ },
+ {
+  "file": "extra/regen/scripts/s3_flat2chart.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/s3_flat2chart.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "bda283713e0fdde77091de97b73f81043f0448ee7a8d46bd2fa0dc2705713bf8"
+ },
+ {
+  "file": "extra/regen/scripts/s6_export_mesh.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/s6_export_mesh.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "9a2e74bf446e8df5248ff954bb4fc5946ef03b0d2680671a3852c66b7dde293e"
+ },
+ {
+  "file": "extra/regen/scripts/s7_mesh2chart.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/s7_mesh2chart.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "843932348a24ac64930d0d5a78be786a7ff9a19ed488ddb0be17cd7adc9b3334"
+ },
+ {
+  "file": "extra/regen/scripts/snaplib.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/snaplib.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "c0302f49d00ce226b0e7b7f76317bd5b200ebe8d219d7155c497835d19d8c2d5"
+ },
+ {
+  "file": "extra/regen/scripts/w6_compare.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/w6_compare.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "2c0c81a17f06eddc3b8228c5804823490de292d593d2c3f70761d8d6de20b788"
+ },
+ {
+  "file": "extra/regen/scripts/w6_evidence.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/w6_evidence.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "b7bfca14e3a6d108eab28588cdf479ff50a55e04fcda8234a2126b0e78ffa3a6"
+ },
+ {
+  "file": "extra/regen/scripts/w6_zone.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/w6_zone.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "9a1603a834a01db8bbe03d996808c9c21aecdaf81271464adc70f128d3ac6928"
+ },
+ {
+  "file": "extra/regen/scripts/w6lib.py",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/scripts/w6lib.py",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "c1e145729105f6c6755c3577a47ecb9e3ec5b1ed6c211c7970ad7a70e8d8434c"
+ },
+ {
+  "file": "extra/regen/specs/PHerc0358_siteB_W6.json",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/specs/PHerc0358_siteB_W6.json",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "c03c7e365b1e0a901da19f14cb723bb640e693c6995f9aefab5e497cdfd0900e"
+ },
+ {
+  "file": "extra/regen/specs/PHerc0358_siteB_W6__control_permuted_planes.json",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/specs/PHerc0358_siteB_W6__control_permuted_planes.json",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "8c4773898e73d888df61240067b97d791ec7ff2a7ab02035cb5b013be1058c72"
+ },
+ {
+  "file": "extra/regen/specs/PHerc0358_siteB_W6__control_reversed_depth_order.json",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/specs/PHerc0358_siteB_W6__control_reversed_depth_order.json",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "a6b1ab4def1c2aca9428fd46b95d597173c2bd7882696485379a5462638777f3"
+ },
+ {
+  "file": "extra/regen/specs/PHerc0358_siteB_W6__single_pass.json",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/specs/PHerc0358_siteB_W6__single_pass.json",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "bcb37bffe9b6b9da34bf87c264d0c00831266bb4042173c4d0e4ad1d77ebc565"
+ },
+ {
+  "file": "extra/regen/specs/W6_signs_zone.json",
+  "origin": "outputs/fable0358_finale/soumission_W6/repro/specs/W6_signs_zone.json",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "1f7d4ce83a27e23a1dd97ba0e4a5f0a1d2e40506399f5274f6d02e930285a9b0"
+ },
+ {
+  "file": "extra/validation/comparison_with_earlier_surfaces.json",
+  "origin": "outputs/fable0358_finale/soumission_W6/validation/comparison_with_earlier_surfaces.json",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "88aa430971189b316b705445f845ea7e21290c2602fac4529ce0462919a54819"
+ },
+ {
+  "file": "extra/validation/depth_variants.json",
+  "origin": "outputs/fable0358_finale/soumission_W6/validation/depth_variants.json",
+  "origin_mtime": "2026-11-11 00:50:59",
+  "sha256": "e8c86b987f2549b2751d7f44e2a25126dfd34a800155bd493417b41acb55e1a1"
+ },
+ {
+  "file": "extra/validation/evidence_signs_zones_fibres.json",
+  "origin": "outputs/fable0358_finale/soumission_W6/validation/evidence_signs_zones_fibres.json",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "a75c8728a27a5d00eeb1f4804883db22c3bff6850047d4aeda5606ef46f6aae1"
+ },
+ {
+  "file": "extra/validation/export_W6.log",
+  "origin": "outputs/fable0358_finale/soumission_W6/validation/export_W6.log",
+  "origin_mtime": "2026-11-11 00:27:23",
+  "sha256": "e20a6a5baee664d7b56aef7a675463e79cf415494b36d56f08466fd88a205313"
+ },
+ {
+  "file": "extra/validation/figures/W6_fibre_directions_vs_rows.png",
+  "origin": "outputs/fable0358_finale/soumission_W6/validation/figures/W6_fibre_directions_vs_rows.png",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "c3a57d4da8ace80418b20ae503764094086c87185a9a64e9ed7b7e1eeb378324"
+ },
+ {
+  "file": "extra/validation/figures/W6_readers_and_controls_same_window_same_tone.png",
+  "origin": "outputs/fable0358_finale/soumission_W6/validation/figures/W6_readers_and_controls_same_window_same_tone.png",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "ccf3f310e66e7443bfb2600613d9d0fa72cbdd754ff2661628ab055cdd96a227"
+ },
+ {
+  "file": "extra/validation/figures/W6_vs_W5_vs_W2_same_3D_points.png",
+  "origin": "outputs/fable0358_finale/soumission_W6/validation/figures/W6_vs_W5_vs_W2_same_3D_points.png",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "d260818fead22997982f813e000ba50d4af0d0dd6b08456e1e23a59719dc700e"
+ },
+ {
+  "file": "extra/validation/figures/W6_zone_distortion_map.png",
+  "origin": "outputs/fable0358_finale/soumission_W6/validation/figures/W6_zone_distortion_map.png",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "06b3365d48e67a3cbbd4a87a87216a8fdea6585736a7273f6c17bbd62883970b"
+ },
+ {
+  "file": "extra/validation/flat2chart_W6.log",
+  "origin": "outputs/fable0358_finale/soumission_W6/validation/flat2chart_W6.log",
+  "origin_mtime": "2026-11-11 00:27:23",
+  "sha256": "fa51164e53a10a15b3c6397f49e3ce66bdf0efb862c7721c9a5f213e140c34e8"
+ },
+ {
+  "file": "extra/validation/flatboi_W6.log",
+  "origin": "outputs/fable0358_finale/soumission_W6/validation/flatboi_W6.log",
+  "origin_mtime": "2026-11-11 00:27:23",
+  "sha256": "7026569c8d036bdbb40fac74e7d6c33eac23fa067d45cd6b49d47dc1377a3c2b"
+ },
+ {
+  "file": "extra/validation/mesh2chart_W6.log",
+  "origin": "outputs/fable0358_finale/soumission_W6/validation/mesh2chart_W6.log",
+  "origin_mtime": "2026-11-11 00:27:23",
+  "sha256": "d8eef0c83f4b3f0f6d4999fc43895efbebff3a818ef25b6b3595b3a386371c1e"
+ },
+ {
+  "file": "extra/validation/signs_and_zone.json",
+  "origin": "outputs/fable0358_finale/soumission_W6/validation/signs_and_zone.json",
+  "origin_mtime": "2026-11-11 00:47:35",
+  "sha256": "1f7d4ce83a27e23a1dd97ba0e4a5f0a1d2e40506399f5274f6d02e930285a9b0"
+ },
+ {
+  "file": "extra/validation/snap_W6s.log",
+  "origin": "outputs/fable0358_finale/soumission_W6/validation/snap_W6s.log",
+  "origin_mtime": "2026-11-11 00:27:23",
+  "sha256": "37c64508340585041b14d49a64e043fdf2689091ab1702470be2c59a614578eb"
+ },
+ {
+  "file": "extra/validation/vc_render_tifxyz_check.json",
+  "origin": "outputs/fable0358_finale/soumission_W6/validation/vc_render_tifxyz_check.json",
+  "origin_mtime": "2026-11-11 00:27:23",
+  "sha256": "3bce3c06fc1f0e2512a5b139fcbb7bca2ba4aae356f0127afc22c58412308bdb"
+ }
+]

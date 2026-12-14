@@ -1,0 +1,33 @@
+{
+ "tool": "vc_render_tifxyz (VC3D AppImage 66cb7c4), remote public volume, crop x 1900-2800, y 1900-2400, 5 slices",
+ "match": {
+  "0": {
+   "my_plane": 10,
+   "corr": 0.9822
+  },
+  "1": {
+   "my_plane": 11,
+   "corr": 0.9709
+  },
+  "2": {
+   "my_plane": 12,
+   "corr": 0.9541
+  },
+  "3": {
+   "my_plane": 13,
+   "corr": 0.9633
+  },
+  "4": {
+   "my_plane": 14,
+   "corr": 0.9744
+  }
+ },
+ "planes": [
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "mean_abs_diff": 3.3749897480010986
+}

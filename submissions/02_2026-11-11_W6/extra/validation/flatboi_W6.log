@@ -1,0 +1,33 @@
+Using SLIM energy: symmetric_dirichlet  (max_iter=60, tol=5e-05)
+Threading env: PASTIX_NUM_THREADS=3, OMP_NUM_THREADS=2, hardware_concurrency=96
+Decimated 409 x 475 to 205 x 238 (stride 2)
+Starting metrics from VC3D flattening -- L2(mean): 2.04239, L2(median): 4.02579, Linf: 8.16922, Area Error: 0.0406066
+PROGRESS 0/60
+[pastix] IPARM_THREAD_NBR=3 (matrix n=54362, lower_nnz=402803)
+[it 1] E = 10.7647
+PROGRESS 1/60
+[it 2] E = 8.04497
+PROGRESS 2/60
+[it 3] E = 8.01621
+PROGRESS 3/60
+[it 4] E = 8.01391
+PROGRESS 4/60
+[it 5] E = 8.01286
+PROGRESS 5/60
+[it 6] E = 8.01228
+PROGRESS 6/60
+[it 7] E = 8.01193
+PROGRESS 7/60
+Converged: ΔE/E = 4.41602e-05 < tol=5e-05 at iter 7/60
+Final stretch -- L2(mean): 1.00073, L2(median): 0.998828, Linf: 1.80386, Area Error: 0.0201904
+Wrote: "surfaces/W6_flat.tifxyz_energies_flatboi.txt"
+Wrote heatmap (PNG): "surfaces/W6_flat.tifxyz_heat_L2.png"
+Wrote heatmap (PNG): "surfaces/W6_flat.tifxyz_heat_Linf.png"
+Wrote heatmap (PNG): "surfaces/W6_flat.tifxyz_heat_kappa.png"
+Wrote heatmap (PNG): "surfaces/W6_flat.tifxyz_heat_logarea.png"
+Wrote: surfaces/W6_flat.tifxyz_heat_ranges.txt
+UV bounds: [-944.29, -888.374] to [2771.51, 2372.75]
+Source-scale mode: grid 465 x 409  scale: 0.125, 0.125  (matched to input tifxyz)
+Valid grid points: 107543 / 190185 (56.5465%)
+Scale (from source tifxyz): 0.125, 0.125
+Wrote: "surfaces/W6_flat.tifxyz"

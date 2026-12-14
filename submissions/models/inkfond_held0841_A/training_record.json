@@ -1,0 +1,42 @@
+{
+ "model": "inkfond_held0841_A",
+ "file": "inkfond_held0841_A.safetensors (training output name: held0841_A.safetensors)",
+ "bytes": 272770952,
+ "sha256": "0d595490692be9b3d0f3a512e5d96f3784e8ce43e5b0ed91ba1020315f07dc6f",
+ "tensors": 508,
+ "base_model": {
+  "name": "Reader V3",
+  "url": "https://huggingface.co/domenicor046/reader-v3",
+  "licence": "MIT",
+  "sha256": "ea405417450abd8ace1b8ff79ebce3adb646c5e48ab95da46844d77efe984d8a"
+ },
+ "training_started": "2026-11-09 21:26:01",
+ "training_finished": "2026-11-09 21:35:57",
+ "training_seconds": 596.0,
+ "updates": 1500,
+ "seed": 3581109,
+ "training_surfaces": [
+  "1447_w058",
+  "1447_w060"
+ ],
+ "training_surface_sha256": [
+  "2bf042d693ce405adf56bebd000b2778a1714eb416dd8533cdb61fa41942b8b5",
+  "fec864685ae8f96c82421495c1a33923eb29a9034429445da68e81d989f06bab"
+ ],
+ "held_out": "all of PHerc0841 (fold \"held0841\"); arm A of that fold",
+ "scan_resolution_of_training_data_um": 8.64,
+ "loss": "binary cross-entropy against smoothed labels 0.25 + 0.5 * y (arm A)",
+ "pherc0358_in_training": false,
+ "reload_check_max_logit_error": 0.0,
+ "note": "Times are Central European Time. The values above were recorded by the original run. The dedicated arm-A reconstruction, the evidence for its settings and the rerun comparison are in train/.",
+ "patch_origins_per_surface_positive_negative": [
+  {
+   "pos": 690,
+   "neg": 72
+  },
+  {
+   "pos": 560,
+   "neg": 21
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "mesh": "/workdir/pommeret/ink0306/prix_out/fable0358_finale/surfaces/PHerc0358_siteB_W6.tifxyz",
+ "stack": "/workdir/pommeret/ink0306/prix_out/fable0358_finale/keep/W6_stack.npy",
+ "signs_zone": "/workdir/pommeret/ink0306/prix_out/fable0358_finale/private/W6_signs_zone.json",
+ "lo": 0.2,
+ "hi": 0.7,
+ "pad": 100,
+ "reference_map": "/workdir/pommeret/ink0306/prix_out/fable0358_finale/maps/W6_cons_rv3tta.npz",
+ "ct_planes": [
+  1,
+  2
+ ],
+ "show_numbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "subtitle": "Volume 20250821151737 (9.362 µm per voxel, 113 keV), crumpled core of the scroll, native XYZ ≈ (2722, 3362, 10323).  One image pixel = one voxel on the mesh.",
+ "map": "/workdir/pommeret/ink0306/prix_out/fable0358_finale/maps/W6_cons_rv3tta.npz",
+ "out": "/workdir/pommeret/ink0306/prix_out/fable0358_finale/soumission_W6/final/PHerc0358_siteB_W6.png",
+ "panel_b": true,
+ "title": "PHerc0358 — mesh PHerc0358_siteB_W6.tifxyz — First Letters Prize",
+ "panel_titles": [
+  "A.  Ink prediction: Reader V3 (public model, used frozen: no training, no tuning), mean of 4 passes; linear tone 0.20 (white) to 0.70 (black)",
+  "B.  Same window, CT 1–2 voxels under the surface of the mesh (papyrus fibres visible); prediction of panel A overlaid in red"
+ ],
+ "footer": [
+  "Outlined area (green): a single convex hexagon of 3.69 cm², measured in 3D on the mesh (pixels of the hexagon that lie off the mesh are counted at their nominal size). It contains the eleven numbered signs whole, with at least 0.51 mm between any of them and the outline.",
+  "Surface: one air-exposed face of one papyrus lamella, followed in the CT alone (no ink information enters the geometry), fold on its left unrolled, holes and margins filled by following the same lamella, flattened in one piece (flatboi / SLIM) and snapped on the measured air-papyrus interface. In the outlined area the mesh is isometric within ±10 % on 99.7 % of its 75-µm cells (±20 % on 99.98 %). Grey-blue: no surface.",
+  "Nothing in the panels is drawn, restored or completed by hand: grey values are the model output; rectangles (rows), brackets (sign sizes), the outline and the 1 cm bar (10 mm measured in 3D along the mesh) are computed, and every annotation line is interrupted wherever it would come within 6 pixels of a mark of the prediction."
+ ]
+}

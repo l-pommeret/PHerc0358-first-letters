@@ -1,0 +1,37 @@
+{
+ "mesh": "/workdir/pommeret/ink0306/prix_out/fable0358_finale/surfaces/PHerc0358_siteB_W6.tifxyz",
+ "stack": "/workdir/pommeret/ink0306/prix_out/fable0358_finale/keep/W6_stack.npy",
+ "signs_zone": "/workdir/pommeret/ink0306/prix_out/fable0358_finale/private/W6_signs_zone.json",
+ "lo": 0.2,
+ "hi": 0.7,
+ "pad": 100,
+ "reference_map": "/workdir/pommeret/ink0306/prix_out/fable0358_finale/maps/W6_cons_rv3tta.npz",
+ "ct_planes": [
+  1,
+  2
+ ],
+ "show_numbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "subtitle": "Volume 20250821151737 (9.362 µm per voxel, 113 keV), crumpled core of the scroll, native XYZ ≈ (2722, 3362, 10323).  One image pixel = one voxel on the mesh.",
+ "map": "/workdir/pommeret/ink0306/prix_out/fable0358_finale/maps/W6_rv3_o+00_reverse.npz",
+ "out": "/workdir/pommeret/ink0306/prix_out/fable0358_finale/soumission_W6/final/controls/PHerc0358_siteB_W6__single_pass.png",
+ "panel_b": false,
+ "title": "PHerc0358 — mesh PHerc0358_siteB_W6.tifxyz — single pass, for comparison with the controls",
+ "panel_titles": [
+  "Reader V3, single pass on the same 17 CT planes; same mesh, same window, same tone (0.20 white to 0.70 black); brackets and rectangles are those of the submitted image"
+ ],
+ "footer": [
+  "Same mesh, window, tone and annotations as the submitted image PHerc0358_siteB_W6.png. The brackets show where the signs are in the submitted image."
+ ]
+}

@@ -1,0 +1,164 @@
+[
+ {
+  "file": "PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz/meta.json",
+  "origin": "outputs/fable0358_geom/surfaces/PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz/meta.json",
+  "origin_mtime": "2026-11-12 19:22:35",
+  "sha256": "efdcea6d7751f1c27dc5457013df9b6104ab3efeae40c93938f4d37aace436dc"
+ },
+ {
+  "file": "PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz/x.tif",
+  "origin": "outputs/fable0358_geom/surfaces/PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz/x.tif",
+  "origin_mtime": "2026-11-12 19:22:35",
+  "sha256": "ce7b86244026abae25a207f0c0c2630fdf1a0d678e1ae1bc2bc881dc30d46cfd"
+ },
+ {
+  "file": "PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz/y.tif",
+  "origin": "outputs/fable0358_geom/surfaces/PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz/y.tif",
+  "origin_mtime": "2026-11-12 19:22:35",
+  "sha256": "9b86433675c26645d430b905c274c7addfece1596150284ab87a2e27ada1c136"
+ },
+ {
+  "file": "PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz/z.tif",
+  "origin": "outputs/fable0358_geom/surfaces/PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz/z.tif",
+  "origin_mtime": "2026-11-12 19:22:35",
+  "sha256": "22663be8f63db74eb371d8bcb64dc6a4cedff64be719c52ecac0d3658b4e7c47"
+ },
+ {
+  "file": "lecture_1411_soir.jpg",
+  "origin": "outputs/deroule_inkfond/lecture_1411_soir.jpg",
+  "origin_mtime": "2026-11-14 21:50:19",
+  "sha256": "6e1cfee031ebc9811ec4e21357dc7476e3b534009b0a3f13e61ddf40f16ab3d7"
+ },
+ {
+  "file": "extra/regen/LISEZ_MOI_reader_v3.json",
+  "origin": "outputs/deroule_inkfond/LISEZ_MOI.json",
+  "origin_mtime": "2026-11-14 10:31:15",
+  "sha256": "2da3976cfaca7e21904693906725c31847949aaa11a14ef56dad332883835b12"
+ },
+ {
+  "file": "extra/regen/LISEZ_MOI_rectina.json",
+  "origin": "outputs/deroule_inkfond/LISEZ_MOI_rectina.json",
+  "origin_mtime": "2026-11-14 14:28:13",
+  "sha256": "deb3b51065580d574ce185f16cbe97c55416185699a33c5a3dbdef015d04066d"
+ },
+ {
+  "file": "extra/regen/r1_run_rectina.sh",
+  "origin": "ramdisk_backup/rectina/r1_run.sh",
+  "origin_mtime": "2026-11-14 14:10:17",
+  "sha256": "cd560561b834cba9ef2bda25fcb9c00d52220238959658c060901a13d0add95f"
+ },
+ {
+  "file": "extra/regen/rectina_sha256.txt",
+  "origin": "ramdisk_backup/rectina/sha.txt",
+  "origin_mtime": "2026-11-14 14:10:16",
+  "sha256": "e50836429a7ae7622c36b179f8869149ed3b400700963fa43b1a911937313b10"
+ },
+ {
+  "file": "extra/regen/rectina_specificite.json",
+  "origin": "outputs/deroule_inkfond/rectina_specificite.json",
+  "origin_mtime": "2026-11-14 14:28:31",
+  "sha256": "4177e755c422c6401b2d2badf467b82d71982c24fa250358bbc87d9955690ffd"
+ },
+ {
+  "file": "extra/regen/scripts/ct.py",
+  "origin": "ramdisk/deroule_inkfond/code/ct.py",
+  "origin_mtime": "2026-11-14 09:05:48",
+  "sha256": "12577a3ba9260a369aef69566c8f3949c17c38dc4beac79204ed5cfd9c30e791"
+ },
+ {
+  "file": "extra/regen/scripts/d1_run.sh",
+  "origin": "ramdisk/deroule_inkfond/code/d1_run.sh",
+  "origin_mtime": "2026-11-14 09:05:48",
+  "sha256": "a79bcfea1caf9c97ecf0b46c0aa0ab9f0810880b3eafd60996228e3706ea653f"
+ },
+ {
+  "file": "extra/regen/scripts/d2_infer.py",
+  "origin": "ramdisk/deroule_inkfond/code/d2_infer.py",
+  "origin_mtime": "2026-11-14 09:04:47",
+  "sha256": "366b2809c55929885d3a9c102d323831e3482145ed9899b1202bab381d9d5511"
+ },
+ {
+  "file": "extra/regen/scripts/d2_infer_rectina.py",
+  "origin": "ramdisk/deroule_inkfond/code/d2_infer_rectina.py",
+  "origin_mtime": "2026-11-14 14:10:18",
+  "sha256": "e7242e968290bf8f45c3f9a0f9001309544e1dc815bb6789fe6e098270fa8a7a"
+ },
+ {
+  "file": "extra/regen/scripts/d2_infer_rv3.py",
+  "origin": "ramdisk/deroule_inkfond/code/d2_infer_rv3.py",
+  "origin_mtime": "2026-11-14 10:28:47",
+  "sha256": "f2de9573f4578c2ce4e67c133cdf02977ea66d5e4ce758501909b874d7f7f525"
+ },
+ {
+  "file": "extra/regen/scripts/d3_images.py",
+  "origin": "ramdisk/deroule_inkfond/code/d3_images.py",
+  "origin_mtime": "2026-11-14 09:04:47",
+  "sha256": "78e4a218855ff17919349ebc81862783afb0f1a5de7c3370f46badd1503710f9"
+ },
+ {
+  "file": "extra/regen/scripts/d3_rectina.py",
+  "origin": "ramdisk/deroule_inkfond/code/d3_rectina.py",
+  "origin_mtime": "2026-11-14 14:24:13",
+  "sha256": "a1df1fb3816b9cbb3daa5003e3b58869ace7fbfdf08530b46f0cc1bd3e493c60"
+ },
+ {
+  "file": "extra/regen/scripts/d4_neutral_rv3.py",
+  "origin": "ramdisk/deroule_inkfond/code/d4_neutral_rv3.py",
+  "origin_mtime": "2026-11-14 10:28:47",
+  "sha256": "cb6a4ff068167f06ba55aa76395a082ebf27efbb713f478c8b45cfa1a1097466"
+ },
+ {
+  "file": "extra/regen/scripts/d5_composite.py",
+  "origin": "ramdisk/deroule_inkfond/code/d5_composite.py",
+  "origin_mtime": "2026-11-14 14:54:39",
+  "sha256": "c976bc0970ea64a0be1d58d406a436d31a934efc0dee031b135fe94df738a5d3"
+ },
+ {
+  "file": "extra/regen/scripts/mk_encre_imgs.py",
+  "origin": "ramdisk/deroule_inkfond/code/mk_encre_imgs.py",
+  "origin_mtime": "2026-11-14 15:12:30",
+  "sha256": "4bb5b72a5353077e3129624ca2d4c653f02adee7bdbf5d9d7d9155e42b61bd8d"
+ },
+ {
+  "file": "extra/regen/scripts/q_rectina.py",
+  "origin": "ramdisk/deroule_inkfond/code/q_rectina.py",
+  "origin_mtime": "2026-11-14 14:25:33",
+  "sha256": "e512a34f1fb45561f02ea1e680fcf45af34473f46e0444bb05f9eed5d6e5d3bd"
+ },
+ {
+  "file": "extra/regen/scripts/r4_lot.py",
+  "origin": "ramdisk/deroule_inkfond/code/r4_lot.py",
+  "origin_mtime": "2026-11-14 14:52:33",
+  "sha256": "62c8bd84e82473f2612d3fede35c03d8bd695a4df558a32998a390c036b3b2f7"
+ },
+ {
+  "file": "extra/regen/scripts/r4_strips.py",
+  "origin": "ramdisk/deroule_inkfond/code/r4_strips.py",
+  "origin_mtime": "2026-11-14 14:51:25",
+  "sha256": "bac9889013ed3728049aa758b36563ed43f99e8448fe3a90d5e10274a369029d"
+ },
+ {
+  "file": "extra/regen/scripts/r4c_lot.py",
+  "origin": "ramdisk/deroule_inkfond/code/r4c_lot.py",
+  "origin_mtime": "2026-11-14 18:33:24",
+  "sha256": "7bb801bef57cbb8b8105a46f2cd2e426e2bacf6575e97b130497932c3d3fe992"
+ },
+ {
+  "file": "extra/regen/scripts/render_par.py",
+  "origin": "ramdisk/deroule_inkfond/code/render_par.py",
+  "origin_mtime": "2026-11-14 09:05:48",
+  "sha256": "ec14f633dd0306d1f879139088b2dacb67479e880f29580109887abc978ef647"
+ },
+ {
+  "file": "controls/composite_F1_TEMOIN_ordre_inverse.jpg",
+  "origin": "outputs/deroule_inkfond/composite_F1_TEMOIN_ordre_inverse.jpg",
+  "origin_mtime": "2026-11-14 14:55:00",
+  "sha256": "a33009d0dd30cba58242150497ea74d932bc19bfded89873bf17539cd0e5cfa8"
+ },
+ {
+  "file": "extra/without_letters/composite_F1_gris.jpg",
+  "origin": "outputs/deroule_inkfond/composite_F1_gris.jpg",
+  "origin_mtime": "2026-11-14 14:54:58",
+  "sha256": "06bc13a7e81db051729cbd0296b7f6071ca6a70cccc304372aebc226d1a8c7a6"
+ }
+]

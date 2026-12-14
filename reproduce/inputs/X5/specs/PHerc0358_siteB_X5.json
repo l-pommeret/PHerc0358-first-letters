@@ -1,0 +1,42 @@
+{
+ "mesh": "@MESH@",
+ "stack": "@WORK@/XJ_stack.npy",
+ "signs_zone": "@INPUTS@/PHerc0358_siteB_X5_signs_zone.json",
+ "lo": 0.2,
+ "hi": 0.7,
+ "pad": 110,
+ "row_pad": 60,
+ "reference_map": "@WORK@/maps/XJ_cons_rv3tta.npz",
+ "ct_planes": [
+  1,
+  2
+ ],
+ "show_numbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "subtitle": "Volume 20250821151737 (9.362 µm per voxel, 113 keV), crumpled core of the scroll, native XYZ ≈ (2600, 4100, 9900).  One image pixel = one voxel on the mesh.",
+ "map": "@WORK@/maps/XJ_cons_rv3tta.npz",
+ "out": "@WORK@/images/PHerc0358_siteB_X5.png",
+ "panel_b": true,
+ "title": "PHerc0358 — mesh PHerc0358_siteB_X5.tifxyz — First Letters Prize submission image",
+ "panel_titles": [
+  "A.  Ink prediction: Reader V3 (public model, used frozen: no training, no tuning), mean of 4 passes; linear tone 0.20 (white) to 0.70 (black)",
+  "B.  Same window, CT 1–2 voxels under the surface of the mesh (papyrus fibres visible); prediction of panel A overlaid in red"
+ ],
+ "footer": [
+  "Outlined area (green): a single octagon of 3.95 cm², measured in 3D on the mesh (pixels of the polygon that lie off the mesh are counted at their nominal size). It contains the 12 numbered signs whole and two unnumbered marks (the one at the left end of row 2 and a small dot at the foot of row 4), with at least 0.22 mm between any of them and the outline. Rows are numbered as on the whole sheet: row 1 lies above the area.",
+  "Surface: one face of one papyrus lamella, followed in the CT alone (no ink information enters the geometry). The sheet is folded on the left: signs 6 and 10 lie on the upper limb of the fold, the other signs on its lower limb. The two limbs are flattened together under one more condition, the continuity of the horizontal papyrus fibres (direction measured in the CT under the face, away from the ink): they are horizontal lines of this chart on both limbs. Two places that the previous mesh (X3) left without surface are now on the mesh. (i) Under the bar of row 2 and in row 3 between signs 6 and 7 (13.5 mm²): the face of the upper limb measured at the air, down to the foot of the fold; interface measured on 52 % of it. (ii) At the bottom of the fold in row 4, right of sign 10 (10.5 mm²): the sheet runs there under the feet of neighbouring lamellae; the mesh follows the layer orientation of the CT from the foot of the upper limb to the lower limb, the interface is measured on 39 % of this band only, and the band is shown stretched by about 19 % along the rows (its length in 3D is 16 % shorter than the gap that the fibre condition leaves between the limbs). In the outlined area the mesh is isometric within ±10 % on 97.6 % of its 75-µm cells (±20 % on 99.88 %), these two places included. Grey-blue: no surface.",
+  "Nothing in the panels is drawn, restored or completed by hand: grey values are the model output; rectangles (rows), brackets (sign sizes), the outline and the 1 cm bar (10 mm measured in 3D along the mesh) are computed, and every annotation line is interrupted wherever it would come within 6 pixels of a mark of the prediction."
+ ]
+}

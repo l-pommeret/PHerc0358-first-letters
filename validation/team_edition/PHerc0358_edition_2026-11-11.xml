@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>PHerc. 0358 — site B, surface WL</title>
+        <respStmt><resp>lecture</resp><persName>jderet</persName></respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>Édition de travail non publiée, produite avec vesuvius-lectiones</authority>
+        <date when="2026-11-11"/>
+        <idno type="commit">d940ff1</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier><idno type="invNo">PHerc. 0358</idno></msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <p>Transcription diplomatique signe par signe. Une lettre douteuse est encodée par &lt;unclear&gt; ; des lectures concurrentes non exclues par &lt;choice&gt;, la première étant retenue. @facs renvoie aux cadres des images d'examen qui appuient la lecture.</p>
+    </encodingDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="img-i-66c58fe2">
+      <graphic url="images/image-1794393024003.jpg"/>
+      <desc>image-1794393024003</desc>
+      <zone xml:id="z-p-14dd0120" corresp="#s-a5971270"/>
+      <zone xml:id="z-p-452abd0c" corresp="#s-63721daa"/>
+      <zone xml:id="z-p-4595b8bc" corresp="#s-676c3b12"/>
+      <zone xml:id="z-p-742cc26a" corresp="#s-e4f93e99"/>
+      <zone xml:id="z-p-7518cb65" corresp="#s-f3c3329d"/>
+      <zone xml:id="z-p-e9cc6af5" corresp="#s-ebee8046"/>
+      <zone xml:id="z-p-fda104a7" corresp="#s-df48743f"/>
+    </surface>
+    <surface xml:id="img-i-c252f952">
+      <graphic url="images/image-1794389249347.jpg"/>
+      <desc>image-1794389249347</desc>
+      <zone xml:id="z-p-f9b7a473" corresp="#s-ebee8046"/>
+    </surface>
+    <surface xml:id="img-i-wl-zone-entiere">
+      <graphic url="images/PHerc0358_siteB_WL_zone-entiere.webp"/>
+      <desc>Site B, surface WL — zone entière, image d'examen — Volume : 20250821151737 ; Résolution (µm) : 9,362 ; Site : B ; Surface : WL (W2 de fable0358_gauche + flanc supérieur du pli, rangées 3 et 4) ; Modèle d'encre : Reader V3 gelé (aucun entraînement) ; Paramètres d'encre : 17 plans centrés sur l'interface air/papyrus, moyenne de 4 passes (profondeur 0, −2, +2 voxels ; entrée tournée de 90°). Ton linéaire 0,20 (blanc) à 0,70 (noir). ; Aplanissement : un seul aplanissement flatboi/SLIM ; Surface tifxyz : surfaces/PHerc0358_fable_avantbeta_WL.tifxyz ; Notes : Signes f et g (à gauche de la charnière) nouveaux et non relus à l'aveugle. Bande de la charnière et trous interpolés. Cadre orange : fenêtre de 4 cm² (26,3 × 15,1 mm nominaux).</desc>
+      <zone xml:id="z-p-134d403c" corresp="#s-f3c3329d"/>
+      <zone xml:id="z-p-141c2ff7" corresp="#s-602a8813"/>
+      <zone xml:id="z-p-14b035ef" corresp="#s-676c3b12"/>
+      <zone xml:id="z-p-25a27a42" corresp="#s-e4f93e99"/>
+      <zone xml:id="z-p-2b5900a5" corresp="#s-df48743f"/>
+      <zone xml:id="z-p-34156c25" corresp="#s-69a9aa57"/>
+      <zone xml:id="z-p-351aafb7" corresp="#s-c584fe65"/>
+      <zone xml:id="z-p-3775958f" corresp="#s-648d5d68"/>
+      <zone xml:id="z-p-3ebe1166" corresp="#s-1f0877b0"/>
+      <zone xml:id="z-p-5f3f1d34" corresp="#s-4661a451"/>
+      <zone xml:id="z-p-62fdc810" corresp="#s-94be942b"/>
+      <zone xml:id="z-p-63303d1d" corresp="#s-697f8d45"/>
+      <zone xml:id="z-p-77a0340d" corresp="#s-12158f39"/>
+      <zone xml:id="z-p-7c577f68" corresp="#s-526a1b75"/>
+      <zone xml:id="z-p-88906f9c" corresp="#s-wl-o"/>
+      <zone xml:id="z-p-a1bcf1cf" corresp="#s-b7e4f906"/>
+      <zone xml:id="z-p-a76fb93b" corresp="#s-329ce0c6"/>
+      <zone xml:id="z-p-b05b094a" corresp="#s-5e540433"/>
+      <zone xml:id="z-p-b1e57769" corresp="#s-ebee8046"/>
+      <zone xml:id="z-p-wl-a" corresp="#s-wl-a"/>
+      <zone xml:id="z-p-wl-b" corresp="#s-wl-b"/>
+      <zone xml:id="z-p-wl-d" corresp="#s-wl-d"/>
+      <zone xml:id="z-p-wl-f" corresp="#s-wl-f"/>
+      <zone xml:id="z-p-wl-g" corresp="#s-wl-g"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="edition" subtype="diplomatic" xml:lang="grc">
+        <ab>
+          <lb n="1"/><gap xml:id="s-69a9aa57" facs="#z-p-34156c25" reason="illegible" quantity="1" unit="character"/><gap xml:id="s-1f0877b0" facs="#z-p-3ebe1166" reason="illegible" quantity="1" unit="character"/>
+          <lb n="2"/><gap xml:id="s-4661a451" facs="#z-p-5f3f1d34" reason="illegible" quantity="1" unit="character"/><gap xml:id="s-5e540433" facs="#z-p-b05b094a" reason="illegible" quantity="1" unit="character"/><unclear xml:id="s-c584fe65" facs="#z-p-351aafb7">Γ</unclear><unclear xml:id="s-12158f39" facs="#z-p-77a0340d">Ο</unclear><seg xml:id="s-wl-a" facs="#z-p-wl-a">Ν</seg><unclear xml:id="s-wl-o" facs="#z-p-88906f9c">Ο</unclear><seg xml:id="s-wl-b" facs="#z-p-wl-b">Υ</seg>
+          <lb n="3"/><gap xml:id="s-a5971270" facs="#z-p-14dd0120" reason="illegible" quantity="1" unit="character"/><gap xml:id="s-697f8d45" facs="#z-p-63303d1d" reason="illegible" quantity="1" unit="character"/><unclear xml:id="s-df48743f" facs="#z-p-2b5900a5 #z-p-fda104a7">Α</unclear><gap xml:id="s-708069df" reason="lost" atLeast="1" atMost="2" unit="character"/><choice xml:id="s-wl-f" facs="#z-p-wl-f"><unclear>Η</unclear><unclear>Τ</unclear></choice><gap xml:id="s-auto-r3-173" reason="lost" atLeast="0" atMost="1" unit="character"/><gap xml:id="s-1ea1a1da" reason="lost" atLeast="0" atMost="1" unit="character"/><unclear xml:id="s-ebee8046" facs="#z-p-e9cc6af5 #z-p-f9b7a473 #z-p-b1e57769">Α</unclear><gap xml:id="s-676c3b12" facs="#z-p-4595b8bc #z-p-14b035ef" reason="illegible" quantity="1" unit="character"/><gap xml:id="s-b7e4f906" facs="#z-p-a1bcf1cf" reason="illegible" quantity="1" unit="character"/><unclear xml:id="s-94be942b" facs="#z-p-62fdc810">Ν</unclear><seg xml:id="s-wl-d" facs="#z-p-wl-d">Α</seg>
+          <lb n="4"/><gap xml:id="s-63721daa" facs="#z-p-452abd0c" reason="illegible" quantity="1" unit="character"/><gap xml:id="s-d06f4d91" reason="lost" atLeast="1" atMost="2" unit="character"/><seg xml:id="s-wl-g" facs="#z-p-wl-g">Γ</seg><gap xml:id="s-49866da9" reason="lost" atLeast="1" atMost="2" unit="character"/><gap xml:id="s-526a1b75" facs="#z-p-7c577f68" reason="illegible" quantity="1" unit="character"/><unclear xml:id="s-329ce0c6" facs="#z-p-a76fb93b">Ν</unclear><gap xml:id="s-648d5d68" facs="#z-p-3775958f" reason="illegible" quantity="1" unit="character"/><gap xml:id="s-auto-r4-109" reason="lost" quantity="1" unit="character" precision="low"/><gap xml:id="s-e4f93e99" facs="#z-p-25a27a42 #z-p-742cc26a" reason="illegible" quantity="1" unit="character"/><gap xml:id="s-f3c3329d" facs="#z-p-134d403c #z-p-7518cb65" reason="illegible" quantity="1" unit="character"/><seg xml:id="s-602a8813" facs="#z-p-141c2ff7">Ν</seg>
+        </ab>
+      </div>
+      <div type="apparatus">
+        <listApp>
+          <app loc="1" from="#s-69a9aa57"><lem><gap reason="illegible" quantity="1" unit="character"/></lem><rdg cert="medium">Σ</rdg></app>
+          <app loc="1" from="#s-1f0877b0"><lem><gap reason="illegible" quantity="1" unit="character"/></lem><rdg cert="medium">Ω</rdg></app>
+          <app loc="2" from="#s-4661a451"><lem><gap reason="illegible" quantity="1" unit="character"/></lem><rdg cert="medium">Ε</rdg></app>
+          <app loc="2" from="#s-5e540433"><lem><gap reason="illegible" quantity="1" unit="character"/></lem><rdg cert="medium">Ρ</rdg></app>
+          <app loc="3" from="#s-697f8d45"><lem><gap reason="illegible" quantity="1" unit="character"/></lem><rdg cert="low">Τ</rdg><rdg cert="low">Ι</rdg></app>
+          <app loc="3" from="#s-wl-f"><lem>Η</lem><rdg cert="low">Τ</rdg></app>
+          <app loc="3" from="#s-676c3b12"><lem><gap reason="illegible" quantity="1" unit="character"/></lem><rdg cert="medium">Β</rdg></app>
+          <app loc="3" from="#s-b7e4f906"><lem><gap reason="illegible" quantity="1" unit="character"/></lem><rdg cert="low">Κ</rdg><rdg cert="low">Α</rdg></app>
+          <app loc="4" from="#s-63721daa"><lem><gap reason="illegible" quantity="1" unit="character"/></lem><rdg cert="medium">Λ</rdg><rdg cert="medium">Α</rdg><rdg cert="low">Ν</rdg></app>
+          <app loc="4" from="#s-e4f93e99"><lem><gap reason="illegible" quantity="1" unit="character"/></lem><rdg cert="medium">Γ</rdg><rdg cert="medium">Τ</rdg><rdg cert="medium">Π</rdg><rdg cert="medium">Ρ</rdg><rdg cert="medium">Β</rdg></app>
+          <app loc="4" from="#s-f3c3329d"><lem><gap reason="illegible" quantity="1" unit="character"/></lem><rdg cert="medium">Ι</rdg></app>
+        </listApp>
+      </div>
+      <div type="commentary">
+        <p corresp="#s-69a9aa57">R?1, fin −2. Lecture probable Σ (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ».. Preuves : <ref target="#z-p-34156c25">pour Σ, qualité 1/5</ref>.</p>
+        <p corresp="#s-1f0877b0">R?1, fin −1. Lecture probable Ω (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ».. Preuves : <ref target="#z-p-3ebe1166">pour Ω, qualité 1/5</ref>.</p>
+        <p corresp="#s-4661a451">R?2, fin −7. Lecture probable Ε (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ».. Preuves : <ref target="#z-p-5f3f1d34">pour Ε, qualité 3/5</ref>.</p>
+        <p corresp="#s-5e540433">R?2, fin −6. Lecture probable Ρ (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ».. Preuves : <ref target="#z-p-b05b094a">pour Ρ, qualité 3/5</ref>.</p>
+        <p corresp="#s-c584fe65">R?2, fin −5. Lecture retenue Γ (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ».. Preuves : <ref target="#z-p-351aafb7">pour Γ, qualité 3/5</ref>.</p>
+        <p corresp="#s-12158f39">R?2, fin −4. Lecture retenue Ο (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ».. Preuves : <ref target="#z-p-77a0340d">pour Ο, qualité 3/5</ref>.</p>
+        <p corresp="#s-wl-a">R?2, fin −3. Lecture retenue Ν (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ».. Mesures reprises de la légende de l'image d'examen WL (zone entière). Rangée = hypothèse R?2. Preuves : <ref target="#z-p-wl-a">observation Ν, qualité 3/5</ref> (Signe mesuré (crochets bleus de l'image).).</p>
+        <p corresp="#s-wl-o">R?2, fin −2. Lecture retenue Ο (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ».. Signe séparé du signe b : le cadre lu Ο, entre a et b, lui avait été rattaché par erreur. Preuves : <ref target="#z-p-88906f9c">pour Ο, qualité 3/5</ref>.</p>
+        <p corresp="#s-wl-b">R?2, fin −1. Lecture retenue Υ (jderet) : sans argument. Mesures reprises de la légende de l'image d'examen WL (zone entière). Rangée = hypothèse R?2. Preuves : <ref target="#z-p-wl-b">observation, qualité 3/5</ref> (Signe mesuré (crochets bleus de l'image).).</p>
+        <p corresp="#s-a5971270">R?3, fin −10 à −13. Sans lecture. Preuves : <ref target="#z-p-14dd0120">pour, qualité 3/5</ref>.</p>
+        <p corresp="#s-697f8d45">R?3, fin −9 à −12. Lecture possible Τ (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ».. Lecture possible Ι (jderet) : sans argument. Preuves : <ref target="#z-p-63303d1d">pour, qualité 3/5</ref>.</p>
+        <p corresp="#s-df48743f">R?3, fin −8 à −11. Lecture retenue Α (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ». Lu sur « image-1794393024003 ».. Preuves : <ref target="#z-p-2b5900a5">pour Α, qualité 3/5</ref> ; <ref target="#z-p-fda104a7">pour Α, qualité 3/5</ref>.</p>
+        <p corresp="#s-wl-f">R?3, fin −6 à −8. Lecture retenue Η (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ».. Lecture possible Τ (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ».. Mesures reprises de la légende de l'image d'examen WL (zone entière). Rangée = hypothèse R?3. Preuves : <ref target="#z-p-wl-f">observation Η, qualité 3/5</ref> (Signe mesuré (crochets bleus de l'image).).</p>
+        <p corresp="#s-ebee8046">R?3, fin −5. Lecture retenue Α (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ». Lu sur « image-1794389249347 ». Lu sur « image-1794393024003 ».. Preuves : <ref target="#z-p-e9cc6af5">pour Α, qualité 3/5</ref> ; <ref target="#z-p-f9b7a473">pour Α, qualité 3/5</ref> ; <ref target="#z-p-b1e57769">pour Α, qualité 2/5</ref>.</p>
+        <p corresp="#s-676c3b12">R?3, fin −4. Lecture probable Β (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ». Lu sur « image-1794393024003 ».. Preuves : <ref target="#z-p-4595b8bc">pour Β, qualité 4/5</ref> ; <ref target="#z-p-14b035ef">pour Β, qualité 2/5</ref>.</p>
+        <p corresp="#s-b7e4f906">R?3, fin −3. Lecture possible Κ (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ».. Lecture possible Α (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ».. Preuves : <ref target="#z-p-a1bcf1cf">pour Α, qualité 3/5</ref>.</p>
+        <p corresp="#s-94be942b">R?3, fin −2. Lecture retenue Ν (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ».. Preuves : <ref target="#z-p-62fdc810">pour Ν, qualité 3/5</ref>.</p>
+        <p corresp="#s-wl-d">R?3, fin −1. Lecture retenue Α (jderet) : sans argument. Mesures reprises de la légende de l'image d'examen WL (zone entière). Rangée = hypothèse R?3. Preuves : <ref target="#z-p-wl-d">observation, qualité 3/5</ref> (Signe mesuré (crochets bleus de l'image).).</p>
+        <p corresp="#s-63721daa">R?4, fin −11 à −13. Lecture probable Λ (jderet) : Lu sur « image-1794393024003 ».. Lecture probable Α (jderet) : Lu sur « image-1794393024003 ».. Lecture possible Ν (jderet) : sans argument. Preuves : <ref target="#z-p-452abd0c">pour Λ, qualité 3/5</ref>.</p>
+        <p corresp="#s-wl-g">R?4, fin −9 à −10 (g). Lecture retenue Γ (jderet) : sans argument. Mesures reprises de la légende de l'image d'examen WL (zone entière). Rangée = hypothèse R?4. Preuves : <ref target="#z-p-wl-g">observation, qualité 3/5</ref> (Signe mesuré (crochets bleus de l'image).).</p>
+        <p corresp="#s-526a1b75">R?4, fin −7. Sans lecture. Preuves : <ref target="#z-p-7c577f68">pour, qualité 3/5</ref>.</p>
+        <p corresp="#s-329ce0c6">R?4, fin −6. Lecture retenue Ν (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ».. Preuves : <ref target="#z-p-a76fb93b">pour Ν, qualité 2/5</ref>.</p>
+        <p corresp="#s-648d5d68">R?4, fin −5. Sans lecture. Preuves : <ref target="#z-p-3775958f">pour, qualité 3/5</ref>.</p>
+        <p corresp="#s-e4f93e99">R?4, fin −3. Lecture probable Γ (jderet) : Lu sur « image-1794393024003 ».. Lecture probable Τ (jderet) : Lu sur « image-1794393024003 ».. Lecture probable Π (jderet) : Lu sur « image-1794393024003 ».. Lecture probable Ρ (jderet) : Lu sur « image-1794393024003 ».. Lecture probable Β (jderet) : Lu sur « image-1794393024003 ».. Preuves : <ref target="#z-p-25a27a42">pour, qualité 3/5</ref> ; <ref target="#z-p-742cc26a">pour Γ, qualité 3/5</ref>.</p>
+        <p corresp="#s-f3c3329d">R?4, fin −2. Lecture probable Ι (jderet) : Lu sur « image-1794393024003 ».. Preuves : <ref target="#z-p-134d403c">pour, qualité 3/5</ref> ; <ref target="#z-p-7518cb65">pour Ι, qualité 3/5</ref>.</p>
+        <p corresp="#s-602a8813">R?4, fin −1. Lecture retenue Ν (jderet) : Lu sur « Site B, surface WL — zone entière, image d'examen ».. Preuves : <ref target="#z-p-141c2ff7">pour Ν, qualité 3/5</ref>.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,53 @@
+"""mkspec.py : private spec of the neutral review set of fable0358_avantbeta (candidates on the joined surface WL, controls, positives)."""
+import sys, json, os
+sys.dont_write_bytecode = True
+B = '/workdir/pommeret/ink0306/prix_out/fable0358_avantbeta/'; M = B + 'maps/'; D = M + 'derived/'; PO = '/workdir/pommeret/ink0306/prix_out/'; P2 = PO + 'fable0358_2/maps/'; PG = PO + 'fable0358_gauche/maps/'
+items = []
+def add(role, label, src, **kw):
+    if not os.path.exists(src): print('MISSING', src); return
+    items.append(dict(role=role, label=label, source=src, **kw))
+Z = [560, 3200, 150, 4500]; WIN = [1332, 2945, 1133, 3946]; R3 = [1880, 2440, 1000, 4050]; R4 = [2540, 3080, 1000, 4100]; R3L = [1880, 2440, 1000, 2700]; R4L = [2540, 3080, 1000, 2900]; LIMB = [1250, 3150, 150, 2250]
+desc = 'WL = W2 joined to the upper limb of the left fold (rows 3-4 unrolled), one SLIM flattening'
+add('candidate', 'WL rv3 TTA consensus, whole zone : ' + desc, M + 'WL_cons_rv3tta.npz', crop=Z)
+add('candidate', 'WL rv3 reverse o0 single pass, whole zone', M + 'WL_rv3_o+00_reverse.npz', crop=Z)
+add('candidate', 'WL tube384 reverse, whole zone', M + 'WL_tube_o+00_reverse.npz', crop=Z)
+add('candidate', 'WL u3d256 reverse, whole zone', M + 'WL_u3d_o+00_reverse.npz', crop=Z)
+add('candidate', 'WL TRACE reverse, whole zone', M + 'WL_trace_o+00_reverse.npz', crop=Z)
+add('candidate', 'WL geometric mean of 4 readers, whole zone', M + 'WL_geo4.npz', crop=Z, lo=0.15, hi=0.6)
+add('candidate', 'WL rv3 consensus, 4 cm2 window (26.3 x 15.1 mm)', M + 'WL_cons_rv3tta.npz', crop=WIN)
+add('candidate', 'WL rv3 consensus, row-3 band full length, x1.5', M + 'WL_cons_rv3tta.npz', crop=R3, zoom=1.5)
+add('candidate', 'WL rv3 consensus, row-4 band full length, x1.5', M + 'WL_cons_rv3tta.npz', crop=R4, zoom=1.5)
+add('candidate', 'WL rv3 consensus, row-3 band LEFT part (new limb signs + hinge + sign read B by the hellenists), x2', M + 'WL_cons_rv3tta.npz', crop=R3L, zoom=2.0)
+add('candidate', 'WL rv3 consensus, row-4 band LEFT part (new limb sign), x2', M + 'WL_cons_rv3tta.npz', crop=R4L, zoom=2.0)
+add('candidate', 'WL tube384, row-3 band LEFT part, x2', M + 'WL_tube_o+00_reverse.npz', crop=R3L, zoom=2.0)
+add('candidate', 'WL u3d256, row-4 band LEFT part, x2', M + 'WL_u3d_o+00_reverse.npz', crop=R4L, zoom=2.0)
+add('candidate', 'WL rv3 reverse o-4, limb part', M + 'WL_rv3_o-04_reverse.npz', crop=LIMB)
+add('candidate', 'WL rv3 reverse o+4, limb part', M + 'WL_rv3_o+04_reverse.npz', crop=LIMB)
+add('candidate', 'WL rv3 consensus, limb part displayed rotated 90 deg CCW', M + 'WL_cons_rv3tta.npz', crop=LIMB, rot90=1)
+add('candidate_other_placement', 'M2c: same limb surface placed rigidly beside W2 (no joint flattening), rv3 consensus', M + 'M2c_cons_rv3tta.npz')
+add('candidate_physical', 'WL texture classifier ts61 of fable0358_lettres (trained on the 5 sure letters of W2 only), whole zone', D + 'WL_tex61.npz', crop=Z, lo=0.1, hi=0.9)
+add('candidate_physical', 'WL geometric mean reader x texture, whole zone', D + 'WL_geo_rv3_tex.npz', crop=Z, lo=0.15, hi=0.7)
+add('previous_surface', 'W2 of fable0358_gauche, rv3 consensus (fold unrolled at row 2 only), whole chart', PG + 'Wv2_cons_rv3tta.npz')
+add('negative_procedure', 'WL rv3 FORWARD order, whole zone', M + 'WL_rv3_o+00_forward.npz', crop=Z)
+add('negative_procedure', 'WL rv3 planes SHUFFLED, whole zone', M + 'WL_rv3_o+00_reverse_shuffle.npz', crop=Z)
+add('negative_procedure', 'WL tube FORWARD, whole zone', M + 'WL_tube_o+00_forward.npz', crop=Z)
+add('negative_procedure', 'WL u3d FORWARD, whole zone', M + 'WL_u3d_o+00_forward.npz', crop=Z)
+add('negative_procedure', 'WL TRACE FORWARD, whole zone', M + 'WL_trace_o+00_forward.npz', crop=Z)
+add('negative_procedure', 'WL rv3 FORWARD, row-3 band LEFT part, x2', M + 'WL_rv3_o+00_forward.npz', crop=R3L, zoom=2.0)
+add('negative_procedure', 'WL rv3 SHUFFLED, row-4 band LEFT part, x2', M + 'WL_rv3_o+00_reverse_shuffle.npz', crop=R4L, zoom=2.0)
+add('negative_procedure', 'M2c rv3 FORWARD', M + 'M2c_rv3_o+00_forward.npz')
+add('negative_procedure', 'M2c texture classifier with SHIFTED labels (control model)', D + 'M2c_tex61ctl.npz', lo=0.1, hi=0.9)
+add('negative_orientation', 'LQf: first-pass limb read WITHOUT flattening/orientation (fibre weave at ~40 deg), rv3 reverse', M + 'LQf_rv3_o+00_reverse.npz')
+add('negative_ct_only', 'WL raw CT at the interface plane (no ink model), limb part', D + 'WL_ct12.npz', crop=LIMB, lo=0.25, hi=0.85)
+add('negative_procedure', 'NHM face rv3 FORWARD', P2 + 'ctl_nhm_c001_rv3_o+00_forward.npz')
+add('negative_anatomical', 'opposite wall of the NHM air pocket (nhm/c000) rv3 reverse', P2 + 'ctl_nhm_c000_rv3_o+00_reverse.npz')
+add('negative_anatomical', 'large exposed face a003t11/c001 rv3 reverse (no response in survey)', P2 + 'ctl_a003t11_c001_rv3_o+00_reverse.npz')
+add('negative_anatomical', 'large exposed face a004t12/c000 rv3 reverse (no response in survey)', P2 + 'ctl_a004t12_c000_rv3_o+00_reverse.npz')
+add('hard_control_mass', 'hz2/c037 mass (passes automatic controls, no letter identity) rv3 reverse', P2 + 'ctl_hz2_c037_rv3_o+00_reverse.npz')
+add('hard_control_mass', 'hz2/c037 mass tube reverse', P2 + 'ctl_hz2_c037_tube_o+00_reverse.npz')
+add('positive_known', 'NHM face (nhm/c001) rv3 reverse', P2 + 'ctl_nhm_c001_rv3_o+00_reverse.npz')
+add('positive_known', 'NHM face tube reverse', P2 + 'ctl_nhm_c001_tube_o+00_reverse.npz')
+add('positive_external', 'PHerc0841 known text, Reader V3 map from inkfond_sol', PO + 'inkfond_sol/maps/base_0841_w00.npz', key='prediction', crop=[2176, 3200, 2176, 3712], um=9.366)
+add('positive_external', 'PHerc0306B prize line, Reader V3 map from inkfond_sol', PO + 'inkfond_sol/maps/base_0306B_final.npz', key='prediction', crop=[420, 1300, 480, 4720], um=8.64)
+add('external_unannotated', 'PHerc0841 zone without annotated ink (probably contains ink; not a true negative)', PO + 'inkfond_sol/maps/base_0841_w00.npz', key='prediction', crop=[384, 1408, 1408, 2944], um=9.366)
+os.makedirs(B + 'private', exist_ok=True); json.dump(dict(seed=358117, prefix='v', items=items), open(B + 'private/neutral_spec_PRIVATE.json', 'w'), indent=1); print(len(items), 'items')

@@ -1,0 +1,91 @@
+[
+ {
+  "file": "LISEZ_MOI.json",
+  "origin": "outputs/belle_image/LISEZ_MOI.json",
+  "origin_mtime": "2026-11-13 11:14:59",
+  "sha256": "5d84a3b56d22cd9f689ce32d83a47c9e9f9863027f3aa0de636b7a2e330373b1"
+ },
+ {
+  "file": "PHerc0358_siteB_F1_rangees_1_a_4_encre_seule.png",
+  "origin": "outputs/belle_image/PHerc0358_siteB_F1_rangees_1_a_4_encre_seule.png",
+  "origin_mtime": "2026-11-13 11:14:59",
+  "sha256": "82cbeafc72705eb776c5f2c25b4f9de7239e08664aec60864e8bcc41be13f232"
+ },
+ {
+  "file": "PHerc0358_siteB_F1_rangees_1_a_4_encre_sur_papyrus.png",
+  "origin": "outputs/belle_image/PHerc0358_siteB_F1_rangees_1_a_4_encre_sur_papyrus.png",
+  "origin_mtime": "2026-11-13 11:14:57",
+  "sha256": "03f472b27ee86b4e9e97cb9e0fc4f98dc67a561a47d3eaacdca179e2d1dcbc60"
+ },
+ {
+  "file": "PHerc0358_siteB_X5b.tifxyz/meta.json",
+  "origin": "outputs/fable0358_x5b/surfaces/PHerc0358_siteB_X5b.tifxyz/meta.json",
+  "origin_mtime": "2026-11-12 09:24:31",
+  "sha256": "febb605c3892e04273007291f8296ce1a991aaf484445daf21385087c82b2322"
+ },
+ {
+  "file": "PHerc0358_siteB_X5b.tifxyz/x.tif",
+  "origin": "outputs/fable0358_x5b/surfaces/PHerc0358_siteB_X5b.tifxyz/x.tif",
+  "origin_mtime": "2026-11-12 09:24:31",
+  "sha256": "c3399bc153252a3903f73d186ffc349a7e5a33db963ae4fa07facfe82366fc06"
+ },
+ {
+  "file": "PHerc0358_siteB_X5b.tifxyz/y.tif",
+  "origin": "outputs/fable0358_x5b/surfaces/PHerc0358_siteB_X5b.tifxyz/y.tif",
+  "origin_mtime": "2026-11-12 09:24:31",
+  "sha256": "503fa62e493efac3568c2d95e8f56fcebf8a4c8ea048454a86312ab90f7ecdea"
+ },
+ {
+  "file": "PHerc0358_siteB_X5b.tifxyz/z.tif",
+  "origin": "outputs/fable0358_x5b/surfaces/PHerc0358_siteB_X5b.tifxyz/z.tif",
+  "origin_mtime": "2026-11-12 09:24:31",
+  "sha256": "a3121251c7c086f00cbbe4938f336954951579acac59738e9b93f5a36d80f40a"
+ },
+ {
+  "file": "PHerc0358_siteB_X5c.tifxyz/meta.json",
+  "origin": "outputs/fable0358_x5b/surfaces/PHerc0358_siteB_X5c.tifxyz/meta.json",
+  "origin_mtime": "2026-11-12 11:16:58",
+  "sha256": "594a2bf31984d43103f65ff90e47c7c80f548aaae2527de6e8e86c1c1bc8b04c"
+ },
+ {
+  "file": "PHerc0358_siteB_X5c.tifxyz/x.tif",
+  "origin": "outputs/fable0358_x5b/surfaces/PHerc0358_siteB_X5c.tifxyz/x.tif",
+  "origin_mtime": "2026-11-12 11:16:58",
+  "sha256": "ab093d4b3418ec9da972555c9491677c8f6f64fe92f466285dbbc51749d24437"
+ },
+ {
+  "file": "PHerc0358_siteB_X5c.tifxyz/y.tif",
+  "origin": "outputs/fable0358_x5b/surfaces/PHerc0358_siteB_X5c.tifxyz/y.tif",
+  "origin_mtime": "2026-11-12 11:16:58",
+  "sha256": "12fd13d773e382d722536b1282a0e83f4dcb213d5d7d131b5b27f8a7dade44a0"
+ },
+ {
+  "file": "PHerc0358_siteB_X5c.tifxyz/z.tif",
+  "origin": "outputs/fable0358_x5b/surfaces/PHerc0358_siteB_X5c.tifxyz/z.tif",
+  "origin_mtime": "2026-11-12 11:16:58",
+  "sha256": "b718c6adeb239b397354c57b565a29aca67b3b567cf2a225987020d88dd7764c"
+ },
+ {
+  "file": "extra/regen/inputs/LISEZ_MOI_maps_fable0358_x5b.txt",
+  "origin": "outputs/fable0358_x5b/maps/LISEZ_MOI.txt",
+  "origin_mtime": "2026-11-12 12:32:19",
+  "sha256": "5174bf9ebacde128da3c957d6491fc2fe4c6d79983873198c55c050bc38e9c79"
+ },
+ {
+  "file": "extra/regen/inputs/PHerc0358_X5c_reader_maps_whole_chart_uint8.npz",
+  "origin": "outputs/fable0358_x5b/maps/PHerc0358_X5c_reader_maps_whole_chart_uint8.npz",
+  "origin_mtime": "2026-11-12 12:31:53",
+  "sha256": "e12443c97e49e858c4ee4c4ca44fd77526686848a091e11f078bb5953e777ae5"
+ },
+ {
+  "file": "extra/regen/make_encre_seule.py",
+  "origin": "written on 2026-12-01 for this repository (see README.md)",
+  "sha256": "c0cb7df8bfd4eccaee6a3ded9127f39cd75576eed0019608dbdd1c3a4f1b719d"
+ },
+ {
+  "file": "extra/regen/original_script/belle_image.py",
+  "origin": "studies/modeles_zone_in/belle_image.py",
+  "origin_mtime": "2026-11-13 11:14:50",
+  "sha256": "8b4b3ddf520c1b5eb973de9733660619f74fd1f966d0158f5cba497c23e45fc7"
+ }
+]

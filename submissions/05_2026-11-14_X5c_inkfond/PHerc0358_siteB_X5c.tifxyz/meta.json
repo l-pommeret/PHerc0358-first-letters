@@ -1,0 +1,225 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "PHerc0358_siteB_X5c",
+ "name": "PHerc0358_siteB_X5c",
+ "scale": [
+  0.25,
+  0.25
+ ],
+ "voxelsize": 9.362,
+ "bbox": [
+  [
+   1795.8994140625,
+   3248.711181640625,
+   8434.4697265625
+  ],
+  [
+   4537.75439453125,
+   5502.64404296875,
+   11229.3330078125
+  ]
+ ],
+ "scroll_source": "PHerc0358",
+ "volume": "20250821151737",
+ "target_volume": "20250821151737-9.362um-1.2m-113keV-masked.zarr",
+ "coordinate_system": "native XYZ voxels, level 0",
+ "area_cm2": 7.8234,
+ "anatomy_certified": false,
+ "note": "Mesh X5c = the mesh PHerc0358_siteB_X5b with further local corrections decided on the CT alone (no ink input), re-flattened locally.  NOTE OF X5b: Mesh X5b = the mesh PHerc0358_siteB_X5 (fable0358_x5) with local corrections, all decided on the CT alone (no ink input), then re-flattened locally. (1) Sunken block of the upper limb of the fold under the lower-left part of sign 6 (row 3) and the interline below it: X5 crossed a steep bend without going down and ran on the top of the lamella above; the nodes now lie on the air->papyrus face followed by strict continuity from the faces under the twelve numbered signs (5 to 17 voxels under X5). (2) New surface in the bay that X5 left without surface left of sign 6: the same followed face, reached by continuity from the corrected block. (3) Two blocks outside the 4-cm2 area (left edge of the far flank, where X5 ran 8-20 voxels under the followed face; under the right end of row 4, where it ran 5-22 voxels above it). Rule: a block is corrected only if three independent CT tests agree (face following from 12 seeds; ordered return following of the neighbouring lamellae; transport of the dip of the CT layering across the block border), if the followed face is found again with a CT threshold of 85 instead of 100 and with a stricter tolerance, if it covers at least 0.5 mm2, and if the corrected mesh lies on a measured interface more often than X5 did. Re-flattening: as-rigid-as-possible on the 3-D triangles in a region of 150 px around the corrections, the nodes that touch the unchanged mesh held on their X5 chart coordinates; everywhere else the nodes are those of X5, bit for bit. Mesh node (i, j) = image pixel (4 i, 4 j); 1 image pixel = 1 voxel = 9.362 um. ORIGINAL NOTE OF X5: written face of one lamella at site B (crumpled core), in one piece: lower limb of the left fold (surface W5 of the earlier studies, rows 1-4) joined across the hinge to the upper limb of the same fold (flank, left ends of rows 3-4). Air->papyrus interface followed in the CT only (no ink input). This mesh is the mesh X3 of fable0358_flanc2 (fibre-guided flattening: the horizontal papyrus fibres are horizontal lines of the chart on both limbs) with one correction: under the bar of row 2 and in row 3 (the plate of 13.8 mm2 that X3 left out), the sheet now follows the face of the flank measured at the air (it lifts 20-40 voxels off the lamella below, which X3 followed) down to the foot of the fold, then the lower limb; this part was placed in the chart of X3 by a harmonic map tied to X3 all around, and the whole was re-flattened (as-rigid-as-possible on the 3-D triangles, rows of X3 kept as fibre lines, lower limb far from the hinge held). Mesh node (i, j) = image pixel (4 i, 4 j); 1 image pixel = 1 voxel = 9.362 um.",
+ "audit": {
+  "mesh_nodes": [
+   971,
+   1354
+  ],
+  "step_voxels": 4,
+  "valid_nodes": 562147,
+  "quads": 557821,
+  "nominal_mm2": 782.262,
+  "area3d_mm2": 782.341,
+  "edge_stretch_along_rows_q1_5_25_50_75_95_99": [
+   0.8731,
+   0.9533,
+   0.9906,
+   1.0029,
+   1.0137,
+   1.0476,
+   1.0923
+  ],
+  "edge_stretch_along_columns_q1_5_25_50_75_95_99": [
+   0.9189,
+   0.9625,
+   0.9886,
+   0.9981,
+   1.0095,
+   1.0421,
+   1.0938
+  ],
+  "frac_edges_outside_20pct": 0.00229,
+  "frac_edges_outside_10pct": 0.0177,
+  "frac_edges_outside_5pct": 0.07991,
+  "nodes_identical_to_X5b_bitwise": 550357,
+  "nodes_changed_position_vs_X5b": 11790,
+  "nodes_new_vs_X5b": 0,
+  "nodes_removed_vs_X5b": 27,
+  "nodes_identical_to_X5_bitwise": 516880,
+  "old_parts_recomputed_vs_X5b": {
+   "nodes": 36707,
+   "max_distance_voxels": 0.0,
+   "q99": 0.0,
+   "validity_differs": 21
+  },
+  "new_parts": {
+   "part_1": {
+    "bbox_chart_y0_y1_x0_x1": [
+     1408,
+     1508,
+     1584,
+     1864
+    ],
+    "nodes_moved_more_than_2_voxels": 616,
+    "moved_mm2": 0.86,
+    "reflattened_nodes": 13641,
+    "moved_part_edges_beyond_10pct": {
+     "X5c": 0.03321,
+     "X5b_same_nodes": 0.05132
+    },
+    "moved_part_edges_beyond_20pct": {
+     "X5c": 0.00453,
+     "X5b_same_nodes": 0.0
+    },
+    "reflattened_edges_beyond_10pct": {
+     "X5c": 0.00338,
+     "X5b_same_nodes": 0.01133
+    },
+    "reflattened_edges_beyond_20pct": {
+     "X5c": 0.00022,
+     "X5b_same_nodes": 0.00036
+    }
+   }
+  },
+  "zone_X5_polygon_edges_beyond_10pct": {
+   "X5c": 0.0193,
+   "X5b": 0.01941,
+   "X5": 0.0202
+  },
+  "zone_X5_polygon_edges_beyond_20pct": {
+   "X5c": 0.00154,
+   "X5b": 0.00154,
+   "X5": 0.00155
+  },
+  "whole_mesh_X5b": {
+   "frac_edges_outside_10pct": 0.01789,
+   "frac_edges_outside_20pct": 0.00229,
+   "area3d_mm2": 782.445
+  },
+  "whole_mesh_X5": {
+   "frac_edges_outside_10pct": 0.01838,
+   "frac_edges_outside_20pct": 0.00228,
+   "area3d_mm2": 780.477
+  }
+ },
+ "audit_X5_original": {
+  "mesh_nodes": [
+   971,
+   1354
+  ],
+  "step_voxels": 4,
+  "valid_nodes": 560619,
+  "quads": 556322,
+  "nominal_mm2": 780.16,
+  "area3d_mm2": 780.477,
+  "edge_stretch_along_rows_q1_5_25_50_75_95_99": [
+   0.8725,
+   0.9518,
+   0.9905,
+   1.003,
+   1.0142,
+   1.0495,
+   1.0936
+  ],
+  "edge_stretch_along_columns_q1_5_25_50_75_95_99": [
+   0.9178,
+   0.9612,
+   0.9883,
+   0.9979,
+   1.0098,
+   1.0452,
+   1.0966
+  ],
+  "frac_edges_outside_20pct": 0.00228,
+  "frac_edges_outside_10pct": 0.018383,
+  "frac_edges_outside_5pct": 0.085743,
+  "nodes_removed_as_not_flattenable_border_seams": 11286,
+  "nodes_replaced_by_interpolation_small_folds": 0
+ },
+ "audit_X5b": {
+  "mesh_nodes": [
+   971,
+   1354
+  ],
+  "step_voxels": 4,
+  "valid_nodes": 562174,
+  "quads": 557852,
+  "nominal_mm2": 782.305,
+  "area3d_mm2": 782.445,
+  "edge_stretch_along_rows_q1_5_25_50_75_95_99": [
+   0.873,
+   0.9528,
+   0.9906,
+   1.003,
+   1.0139,
+   1.0483,
+   1.093
+  ],
+  "edge_stretch_along_columns_q1_5_25_50_75_95_99": [
+   0.9184,
+   0.962,
+   0.9885,
+   0.9981,
+   1.0096,
+   1.0427,
+   1.0943
+  ],
+  "frac_edges_outside_20pct": 0.00229,
+  "frac_edges_outside_10pct": 0.01789,
+  "frac_edges_outside_5pct": 0.08151,
+  "nodes_identical_to_X5_bitwise": 528697,
+  "nodes_changed_position": 31531,
+  "nodes_new": 1946,
+  "nodes_removed": 391,
+  "correction": {
+   "nodes_moved_more_than_2_voxels_or_new": 8843,
+   "moved_or_new_mm2": 12.4,
+   "moved_part_edges_beyond_10pct": {
+    "X5b": 0.03092,
+    "X5_same_nodes": 0.03915
+   },
+   "moved_part_edges_beyond_20pct": {
+    "X5b": 0.00675,
+    "X5_same_nodes": 0.00507
+   },
+   "reflattened_region_edges_beyond_10pct": {
+    "X5b": 0.01201,
+    "X5_same_nodes": 0.02015
+   },
+   "reflattened_region_edges_beyond_20pct": {
+    "X5b": 0.00208,
+    "X5_same_nodes": 0.00188
+   },
+   "zone_X5_polygon_edges_beyond_10pct": {
+    "X5b": 0.01941,
+    "X5": 0.0202
+   },
+   "zone_X5_polygon_edges_beyond_20pct": {
+    "X5b": 0.00154,
+    "X5": 0.00155
+   },
+   "whole_mesh_X5": {
+    "frac_edges_outside_10pct": 0.01838,
+    "frac_edges_outside_20pct": 0.00228,
+    "area3d_mm2": 780.477
+   }
+  }
+ }
+}

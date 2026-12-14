@@ -1,0 +1,70 @@
+{
+ "map": "/workdir/pommeret/ink0306/prix_out/fable0358_3/maps/F1b_cons_rv3tta.npz",
+ "sgeom": "/workdir/pommeret/ink0306/prix_out/fable0358_3/keep/F1b_geom.npz",
+ "window": [
+  940,
+  3300,
+  510,
+  2442
+ ],
+ "lo": 0.2,
+ "hi": 0.7,
+ "letters": [
+  {
+   "id": "a",
+   "box": [
+    1576,
+    1821,
+    843,
+    1287
+   ],
+   "hside": "left"
+  },
+  {
+   "id": "b",
+   "box": [
+    1607,
+    1955,
+    1921,
+    2226
+   ],
+   "hside": "left"
+  },
+  {
+   "id": "c",
+   "box": [
+    2266,
+    2531,
+    1827,
+    1920
+   ],
+   "hside": "left"
+  },
+  {
+   "id": "d",
+   "box": [
+    2205,
+    2532,
+    2030,
+    2295
+   ],
+   "hside": "left"
+  },
+  {
+   "id": "e",
+   "box": [
+    2901,
+    3251,
+    1857,
+    2269
+   ],
+   "hside": "left"
+  }
+ ],
+ "title": "PHerc0358 (volume 20250821151737, 9.362 um) - mesh PHerc0358_fable3_F1b - ink prediction",
+ "out": "/workdir/pommeret/pherc0358-first-letters/soumission/complementary/PHerc0358_fable3_F1b.png",
+ "footer": [
+  "Ink: Reader V3 (public weights, frozen, never trained on PHerc0358), 17 CT planes centred on the air/papyrus interface, mean of 4 passes (depth 0, -2, +2 voxels; input rotated by 90 degrees). Linear tone 0.20 (white) to 0.70 (black). Blue-grey: outside the surface.",
+  "Complementary surface of the same sheet (see ADDITIONAL_INFO.md). Rows are marked in the margins. No stroke has been drawn, restored or completed. The 1 cm bar is measured in 3D along the mesh."
+ ]
+}

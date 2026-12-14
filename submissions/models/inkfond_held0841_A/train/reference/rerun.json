@@ -1,0 +1,28 @@
+{
+  "updates": 1500,
+  "attempts": 1500,
+  "seconds": 489.95743968803436,
+  "seed": 3581109,
+  "surfaces": [
+    "1447_w058",
+    "1447_w060"
+  ],
+  "origins": [
+    [
+      690,
+      72
+    ],
+    [
+      560,
+      21
+    ]
+  ],
+  "base_sha256": "ea405417450abd8ace1b8ff79ebce3adb646c5e48ab95da46844d77efe984d8a",
+  "input_ct_schedule_sha256": "3f3e060c59b2f289dee0c5d8876a3f716ef193dcfc2a16e31b3190d8564b265e",
+  "sha256": "0d595490692be9b3d0f3a512e5d96f3784e8ce43e5b0ed91ba1020315f07dc6f",
+  "tensors": 508,
+  "reload_max_logit_error": 0.0,
+  "gpu": "NVIDIA RTX A6000",
+  "peak_cuda_reserved_bytes": 1048576000,
+  "torch": "2.13.0+cu130"
+}

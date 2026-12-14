@@ -1,0 +1,25 @@
+"""mkspecs.py : JSON specifications of the global images (make_global_image.py)."""
+import json, os, sys
+T0 = '/dev/shm/pommeret_fable0358_deroule'
+zone = json.load(open('/workdir/pommeret/ink0306/prix_out/fable0358_x5b/sauve_shm/examen/PHerc0358_siteB_X5b.json'))['zone']['vertices_chart_yx']
+rows = {'row -2*': -950, 'row -1*': -300, 'row 0': 350, 'row 1': 1000, 'row 2': 1602, 'row 3': 2275, 'row 4': 2931, 'row 5*': 3581, 'row 6*': 4231, 'row 7*': 4881}
+sub = 'PHerc0358, volume 20250821151737 (9.362 um per voxel, 113 keV), crumpled core, native XYZ ~ (2600, 4100, 9900).  Reader V3 (public model, frozen: no training, no tuning).'
+common = ['Green outline: the single area of 3.94 cm2 of the submission image (mesh X5b), unchanged. Rows are numbered as on the sheet; rows 1 to 4 are measured, the labels with * are the positions where further rows would lie at the mean pitch of 6.1 mm (no row is measured there).',
+          'Nothing in the panels is drawn, restored or completed by hand: grey values are the model output; the outline, the row labels (in the margin) and the 1 cm bar are computed; the outline is interrupted where it would come near a mark of the prediction.']
+cm = (os.path.exists(f'{T0}/keep/Gc_cons_rv3tta.npz') and 'cons_rv3tta') or 'rv3_o+00_reverse'
+specs = {
+ 'PHerc0358_siteB_F1_deroule_GLOBAL': dict(geo=f'{T0}/keep/Gc_geo.npz', map=f'{T0}/keep/Gc_{cm}.npz', scale=3, title='PHerc0358, site B — sheet F1 unrolled around the area of the submission (mesh X5b + parts added by this study) — EXAMINATION IMAGE',
+    panel_titles={'A': 'A.  Ink prediction: Reader V3, mean of 4 passes; linear tone 0.20 (white) to 0.70 (black). Grey-blue: no surface', 'B': 'B.  CT 1-2 voxels under the surface (fibres); prediction of panel A in red', 'C': 'C.  Origin and exposure of every pixel (legend below)'},
+    footer=['Surface: the mesh X5b (fable0358_x5b), bit for bit, plus the parts of the same face followed outwards in the CT alone (no ink input) by a dip-guided follower (air->papyrus face, or dark joint under a touching lamella over at most 20 px), kept only where they are linked to X5b through corridors at least 30 px wide without any tear of more than 5 voxels. On known ground (part of X5b withheld and followed again) such linked parts fall back on X5b within 2 voxels for 95 % of their points.',
+            'Panel C: light grey = mesh X5b (darker grey: X5b under a touching lamella). Green = added, linked, and either nearer than 1.9 mm to X5b or confirmed by an ordered return test (followed back from the piece alone, it lands on X5b). Blue = added and linked, farther, return test unclear or not reaching X5b. Magenta = added and linked, but the return test lands on another lamella: NOT to be read as the sheet. Pale shades: face under contact (the reader is not valid there).'] + common),
+ 'PHerc0358_siteB_F1_deroule_GLOBAL_faces_a_l_air': dict(geo=f'{T0}/keep/Gc_geo.npz', map=f'{T0}/keep/Gc_{cm}.npz', scale=3, air_only=True, only_status=[1, 2, 5, 6], panel_c=False, title='PHerc0358, site B — sheet F1 unrolled, faces in the air only (mesh X5b + linked parts; parts whose return test fails are left out) — EXAMINATION IMAGE',
+    panel_titles={'A': 'A.  Ink prediction: Reader V3, mean of 4 passes; linear tone 0.20-0.70. Beige: face under a touching lamella (not shown: reader not valid). Grey-blue: no surface', 'B': 'B.  CT 1-2 voxels under the surface; prediction of panel A in red'}, footer=common),
+ 'PHerc0358_siteB_EXPLORATION_lamelle_non_certifiee': dict(geo=f'{T0}/keep/Gx_geo.npz', map=f'{T0}/keep/Gx_rv3_o+00_reverse.npz', scale=3, title='PHerc0358, site B — EXPLORATION around the sheet F1: faces followed with free joints, LAMELLA NOT CERTIFIED (may be a neighbouring leaf)',
+    panel_titles={'A': 'A.  Ink prediction: Reader V3, single pass; linear tone 0.20-0.70', 'B': 'B.  CT 1-2 voxels under the surface; prediction of panel A in red', 'C': 'C.  Light grey = mesh X5b; orange = followed face (pale: under contact)'},
+    footer=['Exploration only. Outside the mesh X5b the surface was followed with free joints: on known ground this mode leaks to the neighbouring lamellae, and here it is a patchwork of pieces separated by tears. A mark seen outside X5b on this image is ink of the scroll at that place, on a lamella that is NOT known to be the sheet F1. On the followed part the reader answers on 2.2 % of the pixels in read order and on 2.0 % in inverted order: most of the grey there is not signal.'] + common),
+ 'PHerc0358_siteB_EXPLORATION_temoin_ordre_inverse': dict(geo=f'{T0}/keep/Gx_geo.npz', map=f'{T0}/keep/Gx_rv3_o+00_forward.npz', scale=3, panel_b=False, panel_c=False, title='CONTROL of the exploration image: Reader V3 with the plane order inverted',
+    panel_titles={'A': 'A.  Reader V3, inverted plane order (procedure control); linear tone 0.20-0.70'}, footer=common[1:]),
+}
+for k, sp in specs.items():
+    sp.update(out=f'{T0}/examen/{k}.png', jpg=f'{T0}/examen/{k}.jpg', subtitle=sub, rows=rows, zone=zone, lo=0.2, hi=0.7); json.dump(sp, open(f'{T0}/tmp/spec_{k}.json', 'w'), indent=1)
+print('\n'.join(specs))

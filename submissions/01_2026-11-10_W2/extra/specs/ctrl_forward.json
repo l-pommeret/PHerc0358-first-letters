@@ -1,0 +1,36 @@
+{
+ "sgeom": "/workdir/pommeret/ink0306/prix_out/fable0358_gauche/keep/Wv2_geom.npz",
+ "window": [
+  798,
+  2934,
+  572,
+  2708
+ ],
+ "lo": 0.2,
+ "hi": 0.7,
+ "rows": [
+  [
+   "row 1",
+   905
+  ],
+  [
+   "row 2",
+   1480
+  ],
+  [
+   "row 3",
+   2150
+  ],
+  [
+   "row 4",
+   2800
+  ]
+ ],
+ "map": "/workdir/pommeret/ink0306/prix_out/fable0358_gauche/maps/Wv2_rv3_o+00_forward.npz",
+ "title": "CONTROL - PHerc0358 (volume 20250821151737, 9.362 um) - mesh PHerc0358_fable_gauche_W2 - depth order of the input reversed",
+ "out": "/workdir/pommeret/pherc0358-first-letters/soumission/final/controls/PHerc0358_fable_gauche_W2_control_reversed_depth.png",
+ "footer": [
+  "Same mesh, window and tone as the submitted image; single Reader V3 pass with the CT planes fed in the opposite depth order (the side facing the papyrus instead of the air).",
+  "Surface: air-exposed face of the papyrus sheet at site B, followed by height continuity from a seed through the left fold (CT only, no ink information), flattened with flatboi (SLIM) and rotated so that the rows are horizontal; mesh PHerc0358_fable_gauche_W2.tifxyz. Window: 2136 x 2136 px = 20.0 x 20.0 mm nominal (4.0 cm2)."
+ ]
+}

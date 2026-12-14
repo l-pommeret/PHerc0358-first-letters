@@ -1,0 +1,8 @@
+flat mesh (3, 409, 465) valid nodes 107543 step 8.0
+pairs 93640 rigid residual px median/90/99 10.06 26.79 43.85 | mirrored fit median 841.61
+mirror False rotation deg 0.120 translation [ 36.57 -20.38]
+normals vs W5: n 4257 median dot 0.9969 frac same side 0.9979
+view not mirrored (observer on the air side): frac 1.00000
+stretch d/dy pct [0.906 0.966 0.997 1.039 1.121] d/dx [0.917 0.965 1.001 1.039 1.119]
+displacement vs W5 frame on the W2 domain, px: median 10.06 p90 26.79 p99 43.85 max 80.25
+chart (3, 3272, 3793) valid px 6797564 mm2 595.79

@@ -1,0 +1,39 @@
+{
+ "mesh": "@MESH@",
+ "stack": "@WORK@/XJ_stack.npy",
+ "signs_zone": "@INPUTS@/PHerc0358_siteB_X5_signs_zone.json",
+ "lo": 0.2,
+ "hi": 0.7,
+ "pad": 110,
+ "row_pad": 60,
+ "reference_map": "@WORK@/maps/XJ_cons_rv3tta.npz",
+ "ct_planes": [
+  1,
+  2
+ ],
+ "show_numbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "subtitle": "Volume 20250821151737 (9.362 µm per voxel, 113 keV), crumpled core of the scroll, native XYZ ≈ (2600, 4100, 9900).  One image pixel = one voxel on the mesh.",
+ "map": "@WORK@/maps/XJ_cons_rv3tta_FORWARD.npz",
+ "out": "@WORK@/images/controls/PHerc0358_siteB_X5__control_reversed_depth_order_mean_of_4.png",
+ "panel_b": false,
+ "title": "PHerc0358 — mesh PHerc0358_siteB_X5.tifxyz — CONTROL: CT planes in reversed depth order, mean of 4 passes",
+ "panel_titles": [
+  "Reader V3, mean of 4 passes (same averaging as the examination image); same mesh, same window, same tone (0.20 white to 0.70 black); brackets and rectangles are those of the examination image"
+ ],
+ "footer": [
+  "Same mesh, window, tone and annotations as the examination image PHerc0358_siteB_X5.png. The brackets show where the signs are in that image."
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "image": "PHerc0358_fable_gauche_W2.png",
+ "window_chart_px": [
+  798,
+  2934,
+  572,
+  2708
+ ],
+ "window_px": [
+  2136,
+  2136
+ ],
+ "nominal_mm": [
+  19.997232,
+  19.997232
+ ],
+ "nominal_rect_cm2": 3.99889287661824,
+ "area3d_valid_cm2": 3.5160235595703124,
+ "bar_px": 1058,
+ "bar_mm_3d": 9.999999046325684,
+ "letters": [
+  {
+   "id": "a",
+   "box": [
+    1364,
+    1614,
+    1223,
+    1659
+   ],
+   "height_px": 250,
+   "width_px": 436,
+   "height_mm": 2.34,
+   "width_mm": 4.1
+  },
+  {
+   "id": "b",
+   "box": [
+    1356,
+    1696,
+    2295,
+    2606
+   ],
+   "height_px": 340,
+   "width_px": 311,
+   "height_mm": 3.2,
+   "width_mm": 2.95
+  },
+  {
+   "id": "c",
+   "box": [
+    2015,
+    2278,
+    2217,
+    2306
+   ],
+   "height_px": 263,
+   "width_px": 89,
+   "height_mm": 2.45,
+   "width_mm": 0.87
+  },
+  {
+   "id": "d",
+   "box": [
+    1950,
+    2278,
+    2414,
+    2673
+   ],
+   "height_px": 328,
+   "width_px": 259,
+   "height_mm": 3.11,
+   "width_mm": 2.44
+  },
+  {
+   "id": "e",
+   "box": [
+    2018,
+    2310,
+    1166,
+    1285
+   ],
+   "height_px": 292,
+   "width_px": 119,
+   "height_mm": 2.73,
+   "width_mm": 1.12
+  }
+ ],
+ "tone": [
+  0.2,
+  0.7
+ ],
+ "map": "Wv2_cons_rv3tta.npz"
+}

@@ -1,0 +1,7 @@
+surface,support,pixels,unequal,pearson,mae,rmse,max_abs,agree_at_0_5
+0841_w00,measured CT,14421200,0,1.0,0.0,0.0,0.0,1.0
+0841_w00,evaluation,858150,0,1.0,0.0,0.0,0.0,1.0
+0841_ag144,measured CT,14486100,0,1.0,0.0,0.0,0.0,1.0
+0841_ag144,evaluation,860364,0,1.0,0.0,0.0,0.0,1.0
+0841_ag174,measured CT,13643900,0,1.0,0.0,0.0,0.0,1.0
+0841_ag174,evaluation,816922,0,1.0,0.0,0.0,0.0,1.0

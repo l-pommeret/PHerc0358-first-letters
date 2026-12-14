@@ -1,0 +1,128 @@
+{
+  "id": "inkfond_held0841_A",
+  "path": "/workdir/pommeret/ink0306/prix_out/inkfond_sol/models/held0841_A.safetensors",
+  "family": "villa_safe",
+  "target_um": 8.64,
+  "source": "/workdir/pommeret/ink0306/prix_out/inkfond_sol/models/held0841_A.safetensors",
+  "base_path": "/people/pommeret/vesuvius/models/reader-v3/reader-v3.pth",
+  "training": "Reader-v3 affiné 1500 mises à jour ; aucun PHerc0358 ; sources 1447_w058, 1447_w060 ; A: BCE labels lissés",
+  "training_sources": [
+    "1447_w058",
+    "1447_w060"
+  ],
+  "training_source": "/people/pommeret/vesuvius/agents/inkfond_sol/results/held0841_A_plan.json",
+  "training_resolutions_um": [
+    8.64
+  ],
+  "resolution_basis": "Derniers gradients seulement sur1447_w058/w060, meta.json um=8.64.",
+  "recipe_version": "physical_scale_audit_v2",
+  "pid": 1951953,
+  "started": "2026-11-13T20:47:55",
+  "gpu": "0",
+  "window": [
+    700,
+    3360,
+    1180,
+    4460
+  ],
+  "passes": {
+    "read": {
+      "seconds": 11.74413251876831,
+      "tiles": 284,
+      "peak_cuda_reserved_gib": 3.5546875,
+      "mean": 0.3530271649360657,
+      "p99": 0.7602302432060242,
+      "finite": 1.0
+    },
+    "reversed": {
+      "seconds": 11.65876054763794,
+      "tiles": 284,
+      "peak_cuda_reserved_gib": 3.5546875,
+      "mean": 0.344535231590271,
+      "p99": 0.5744238495826721,
+      "finite": 1.0
+    }
+  },
+  "depth": 17,
+  "patch": 384,
+  "normalization": "tifxyz_robust",
+  "tta": "mirror4",
+  "stride": 192,
+  "memory_layout_benchmark": {
+    "seconds_per_batch": {
+      "contiguous_b1": 0.018467124085873365,
+      "contiguous_b2": 0.021269511431455612,
+      "contiguous_b4": 0.04061472346074879,
+      "contiguous_b8": 0.07260603597387671,
+      "channels_last_b1": 0.01912908209487796,
+      "channels_last_b2": 0.03730074199847877,
+      "channels_last_b4": 0.07097831601276994,
+      "channels_last_b8": 0.13848368544131517
+    },
+    "channels_last": false,
+    "batch": 8,
+    "score_parity": {
+      "contiguous_b1": {
+        "mean": 0.0,
+        "max": 0.0
+      },
+      "contiguous_b2": {
+        "mean": 2.371470372963813e-06,
+        "max": 0.0003860890865325928
+      },
+      "contiguous_b4": {
+        "mean": 2.4965790998976445e-06,
+        "max": 0.00038313865661621094
+      },
+      "contiguous_b8": {
+        "mean": 5.96603422309272e-06,
+        "max": 0.00038313865661621094
+      },
+      "channels_last_b1": {
+        "mean": 6.570543064299272e-06,
+        "max": 0.0003838539123535156
+      },
+      "channels_last_b2": {
+        "mean": 6.3411621340492275e-06,
+        "max": 0.00039121508598327637
+      },
+      "channels_last_b4": {
+        "mean": 2.3949608021212043e-06,
+        "max": 0.00037541985511779785
+      },
+      "channels_last_b8": {
+        "mean": 5.997670996293891e-06,
+        "max": 0.000385969877243042
+      }
+    },
+    "tile": [
+      64,
+      448,
+      64,
+      448
+    ],
+    "criterion": "minimum seconds per patch, same weights, no labels or reading involved"
+  },
+  "offsets_voxels_into_papyrus": [
+    -7.383037812433244,
+    -6.460158085879087,
+    -5.5372783593249295,
+    -4.614398632770772,
+    -3.691518906216622,
+    -2.7686391796624648,
+    -1.8457594531083075,
+    -0.9228797265541573,
+    0.0,
+    0.9228797265541573,
+    1.8457594531083075,
+    2.7686391796624648,
+    3.691518906216622,
+    4.614398632770772,
+    5.5372783593249295,
+    6.460158085879087,
+    7.383037812433244
+  ],
+  "load_seconds": 12.111273527145386,
+  "total_seconds": 37.389129400253296,
+  "status": "done"
+}

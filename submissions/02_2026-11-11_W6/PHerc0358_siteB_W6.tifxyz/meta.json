@@ -1,0 +1,63 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "PHerc0358_siteB_W6",
+ "name": "PHerc0358_siteB_W6",
+ "scale": [
+  0.25,
+  0.25
+ ],
+ "voxelsize": 9.362,
+ "bbox": [
+  [
+   1889.61572265625,
+   3248.69970703125,
+   8416.4306640625
+  ],
+  [
+   4542.04345703125,
+   5055.74560546875,
+   10995.455078125
+  ]
+ ],
+ "scroll_source": "PHerc0358",
+ "volume": "20250821151737",
+ "target_volume": "20250821151737-9.362um-1.2m-113keV-masked.zarr",
+ "coordinate_system": "native XYZ voxels, level 0",
+ "area_cm2": 5.695,
+ "anatomy_certified": false,
+ "note": "written face of one lamella at site B (crumpled core): air->papyrus interface followed in the CT only (no ink input), fold on the left unrolled, holes and margins filled by following the same lamella, flattened as one piece with flatboi/SLIM (symmetric Dirichlet), placed by a rigid motion so that the rows of writing are horizontal, then snapped on the measured interface; border seams that cannot be flattened removed. Mesh node (i, j) = image pixel (4 i, 4 j); 1 image pixel = 1 voxel = 9.362 um.",
+ "audit": {
+  "mesh_nodes": [
+   818,
+   949
+  ],
+  "step_voxels": 4,
+  "valid_nodes": 406507,
+  "quads": 403464,
+  "nominal_mm2": 565.799,
+  "area3d_mm2": 569.495,
+  "edge_stretch_along_rows_q1_5_25_50_75_95_99": [
+   0.9448,
+   0.9713,
+   0.9938,
+   1.0038,
+   1.0145,
+   1.0436,
+   1.0861
+  ],
+  "edge_stretch_along_columns_q1_5_25_50_75_95_99": [
+   0.9453,
+   0.9735,
+   0.9904,
+   0.999,
+   1.0101,
+   1.0409,
+   1.0826
+  ],
+  "frac_edges_outside_20pct": 0.001493,
+  "frac_edges_outside_10pct": 0.008597,
+  "frac_edges_outside_5pct": 0.048262,
+  "nodes_removed_as_not_flattenable_border_seams": 13302
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "model": "rectina m4 m2 m3 m1",
+ "surface": "fable0358_geom PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz",
+ "chart_shape": [
+  6573,
+  8201
+ ],
+ "target_um": 9.362,
+ "depth": 17,
+ "tta": "mirror4",
+ "passes": {
+  "m4": {
+   "read": {
+    "seconds": 58.87330484390259,
+    "tiles": 1082,
+    "mean": 0.29081791639328003,
+    "p99": 0.7490196228027344
+   },
+   "reversed": {
+    "seconds": 57.28451704978943,
+    "tiles": 1082,
+    "mean": 0.27684542536735535,
+    "p99": 0.4156862795352936
+   }
+  },
+  "m2": {
+   "read": {
+    "seconds": 59.276713371276855,
+    "tiles": 1082,
+    "mean": 0.31695494055747986,
+    "p99": 0.7882353067398071
+   },
+   "reversed": {
+    "seconds": 57.85381245613098,
+    "tiles": 1082,
+    "mean": 0.29766741394996643,
+    "p99": 0.5529412031173706
+   }
+  },
+  "m3": {
+   "read": {
+    "seconds": 195.16521644592285,
+    "tiles": 8838,
+    "mean": 0.2965823709964752,
+    "p99": 0.6823529601097107
+   },
+   "reversed": {
+    "seconds": 202.46939516067505,
+    "tiles": 8838,
+    "mean": 0.2841997742652893,
+    "p99": 0.41960784792900085
+   }
+  },
+  "m1": {
+   "read": {
+    "seconds": 191.61075282096863,
+    "tiles": 8838,
+    "mean": 0.31751519441604614,
+    "p99": 0.7450980544090271
+   },
+   "reversed": {
+    "seconds": 184.8090362548828,
+    "tiles": 8838,
+    "mean": 0.3003208041191101,
+    "p99": 0.529411792755127
+   }
+  }
+ },
+ "note": "Rectina checkpoints from huggingface.co/evilaliv3/rectina (sha256 in /dev/shm/pommeret_rectina/sha.txt); single centred 17-plane window (the card averages 7 starts); chart = mesh nodes x4 bilinear (1 px = 1 voxel), normals from mesh derivatives, oriented like the X5c chart (median dot 0.9997 on the overlap); read = same plane convention as modeles_zone run_one"
+}

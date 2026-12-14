@@ -1,0 +1,56 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "PHerc0358_fable3_F1b",
+ "name": "PHerc0358_fable3_F1b",
+ "scale": [
+  0.125,
+  0.125
+ ],
+ "voxelsize": 9.362,
+ "scroll_source": "PHerc0358",
+ "target_volume": "20250821151737-9.362um-1.2m-113keV-masked.zarr",
+ "coordinate_system": "native XYZ level 0",
+ "anatomy_certified": false,
+ "note": "F1 of study fable0358_2 (air->papyrus top face grown by height continuity from the site-B seed, re-flattened with flatboi/SLIM; CT only, no ink input) with the small holes of the flattened mesh filled by interpolation of the position field (study fable0358_3)",
+ "audit": {
+  "name": "PHerc0358_fable3_F1b",
+  "chart_shape": [
+   3541,
+   3313
+  ],
+  "step": 8,
+  "valid_px": 6667572,
+  "support_px": 3912403,
+  "nominal_valid_mm2": 584.3929764571681,
+  "nominal_support_mm2": 342.910557886732,
+  "area3d_valid_mm2": 579.1093139648438,
+  "stretch_rows_q_1_5_25_50_75_95_99": [
+   0.729362016916275,
+   0.9229520320892334,
+   0.9882581830024719,
+   1.0025206804275513,
+   1.01416015625,
+   1.066858458518982,
+   1.2783515548706044
+  ],
+  "stretch_cols_q_1_5_25_50_75_95_99": [
+   0.6574566030502319,
+   0.9207987189292908,
+   0.9877263307571411,
+   1.0001119375228882,
+   1.016547441482544,
+   1.074200654029846,
+   1.2976900053024254
+  ],
+  "frac_outside_20pct_valid": 0.04825877388257612,
+  "frac_outside_20pct_on_support": 0.018644383075536224,
+  "frac_outside_10pct_on_support": 0.0581367063974702,
+  "shear_deg_q_50_90_99": [
+   1.0034685735453166,
+   5.521177226035241,
+   36.95284959622788
+  ],
+  "view_not_mirrored_fraction": 0.9991966549875143
+ }
+}

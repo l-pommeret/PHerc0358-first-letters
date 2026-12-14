@@ -1,0 +1,97 @@
+[
+ {
+  "file": "LISEZ_MOI_belle_image.json",
+  "origin": "outputs/belle_image/LISEZ_MOI.json",
+  "origin_mtime": "2026-11-13 11:14:59",
+  "sha256": "5d84a3b56d22cd9f689ce32d83a47c9e9f9863027f3aa0de636b7a2e330373b1"
+ },
+ {
+  "file": "PHerc0358_siteB_X5b.tifxyz/meta.json",
+  "origin": "outputs/fable0358_x5b/surfaces/PHerc0358_siteB_X5b.tifxyz/meta.json",
+  "origin_mtime": "2026-11-12 09:24:31",
+  "sha256": "febb605c3892e04273007291f8296ce1a991aaf484445daf21385087c82b2322"
+ },
+ {
+  "file": "PHerc0358_siteB_X5b.tifxyz/x.tif",
+  "origin": "outputs/fable0358_x5b/surfaces/PHerc0358_siteB_X5b.tifxyz/x.tif",
+  "origin_mtime": "2026-11-12 09:24:31",
+  "sha256": "c3399bc153252a3903f73d186ffc349a7e5a33db963ae4fa07facfe82366fc06"
+ },
+ {
+  "file": "PHerc0358_siteB_X5b.tifxyz/y.tif",
+  "origin": "outputs/fable0358_x5b/surfaces/PHerc0358_siteB_X5b.tifxyz/y.tif",
+  "origin_mtime": "2026-11-12 09:24:31",
+  "sha256": "503fa62e493efac3568c2d95e8f56fcebf8a4c8ea048454a86312ab90f7ecdea"
+ },
+ {
+  "file": "PHerc0358_siteB_X5b.tifxyz/z.tif",
+  "origin": "outputs/fable0358_x5b/surfaces/PHerc0358_siteB_X5b.tifxyz/z.tif",
+  "origin_mtime": "2026-11-12 09:24:31",
+  "sha256": "a3121251c7c086f00cbbe4938f336954951579acac59738e9b93f5a36d80f40a"
+ },
+ {
+  "file": "PHerc0358_siteB_X5c.tifxyz/meta.json",
+  "origin": "outputs/fable0358_x5b/surfaces/PHerc0358_siteB_X5c.tifxyz/meta.json",
+  "origin_mtime": "2026-11-12 11:16:58",
+  "sha256": "594a2bf31984d43103f65ff90e47c7c80f548aaae2527de6e8e86c1c1bc8b04c"
+ },
+ {
+  "file": "PHerc0358_siteB_X5c.tifxyz/x.tif",
+  "origin": "outputs/fable0358_x5b/surfaces/PHerc0358_siteB_X5c.tifxyz/x.tif",
+  "origin_mtime": "2026-11-12 11:16:58",
+  "sha256": "ab093d4b3418ec9da972555c9491677c8f6f64fe92f466285dbbc51749d24437"
+ },
+ {
+  "file": "PHerc0358_siteB_X5c.tifxyz/y.tif",
+  "origin": "outputs/fable0358_x5b/surfaces/PHerc0358_siteB_X5c.tifxyz/y.tif",
+  "origin_mtime": "2026-11-12 11:16:58",
+  "sha256": "12fd13d773e382d722536b1282a0e83f4dcb213d5d7d131b5b27f8a7dade44a0"
+ },
+ {
+  "file": "PHerc0358_siteB_X5c.tifxyz/z.tif",
+  "origin": "outputs/fable0358_x5b/surfaces/PHerc0358_siteB_X5c.tifxyz/z.tif",
+  "origin_mtime": "2026-11-12 11:16:58",
+  "sha256": "b718c6adeb239b397354c57b565a29aca67b3b567cf2a225987020d88dd7764c"
+ },
+ {
+  "file": "controls/inkfond_held0841_A_TEMOIN_ordre_inverse.png",
+  "origin": "outputs/belle_image/inkfond_held0841_A/inkfond_held0841_A_TEMOIN_ordre_inverse.png",
+  "origin_mtime": "2026-11-14 08:45:26",
+  "sha256": "a8c77aba7be3bce82c1037e6a4108dfd2e5b793c7fc58a3b3e284fc51266da75"
+ },
+ {
+  "file": "inkfond_held0841_A_encre_sur_papyrus.png",
+  "origin": "outputs/belle_image/inkfond_held0841_A/inkfond_held0841_A_encre_sur_papyrus.png",
+  "origin_mtime": "2026-11-14 08:45:19",
+  "sha256": "96f619fc380fc0798d7e350f7b0b359953ba595e1a2369f13a8c3f35c4153140"
+ },
+ {
+  "file": "inkfond_held0841_A_encre_ton_commun.png",
+  "origin": "outputs/belle_image/inkfond_held0841_A/inkfond_held0841_A_encre_ton_commun.png",
+  "origin_mtime": "2026-11-14 08:45:28",
+  "sha256": "fa4bed63a50821db74e7e77f67ee86f5663f98e5dd9c823adebbf3b34bd8bf29"
+ },
+ {
+  "file": "extra/regen/inputs/inkfond_held0841_A_inference_log.json",
+  "origin": "outputs/modeles_zone/logs/inkfond_held0841_A.json",
+  "origin_mtime": "2026-11-13 20:48:32",
+  "sha256": "c65bf762d9be1d572b12146e4c06c35971532ca8af19b6278dd344fc95b865a3"
+ },
+ {
+  "file": "extra/regen/inputs/inkfond_held0841_A_read.npz",
+  "origin": "outputs/modeles_zone/maps/inkfond_held0841_A_read.npz",
+  "origin_mtime": "2026-11-13 20:48:19",
+  "sha256": "096185410a399155b6d5ae6ba4c486a92085301783f5b032f478c7da4b4bfeaf"
+ },
+ {
+  "file": "extra/regen/inputs/inkfond_held0841_A_reversed.npz",
+  "origin": "outputs/modeles_zone/maps/inkfond_held0841_A_reversed.npz",
+  "origin_mtime": "2026-11-13 20:48:32",
+  "sha256": "4e09c24d7d1fbd9779e3c5a03156f44173cd3ee4ec39260f73512da5087737ce"
+ },
+ {
+  "file": "extra/regen/make_ton_commun.py",
+  "origin": "written on 2026-12-01 for this repository (see README.md)",
+  "sha256": "6f9a36f4542a7f2765ccb019820a2fcbcefd759ef48bf4af8283b3712de73285"
+ }
+]

@@ -1,0 +1,64 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "PHerc0358_siteB_X5",
+ "name": "PHerc0358_siteB_X5",
+ "scale": [
+  0.25,
+  0.25
+ ],
+ "voxelsize": 9.362,
+ "bbox": [
+  [
+   1795.8994140625,
+   3248.711181640625,
+   8434.4697265625
+  ],
+  [
+   4537.75439453125,
+   5502.64404296875,
+   11229.3330078125
+  ]
+ ],
+ "scroll_source": "PHerc0358",
+ "volume": "20250821151737",
+ "target_volume": "20250821151737-9.362um-1.2m-113keV-masked.zarr",
+ "coordinate_system": "native XYZ voxels, level 0",
+ "area_cm2": 7.8048,
+ "anatomy_certified": false,
+ "note": "written face of one lamella at site B (crumpled core), in one piece: lower limb of the left fold (surface W5 of the earlier studies, rows 1-4) joined across the hinge to the upper limb of the same fold (flank, left ends of rows 3-4). Air->papyrus interface followed in the CT only (no ink input). This mesh is the mesh X3 of fable0358_flanc2 (fibre-guided flattening: the horizontal papyrus fibres are horizontal lines of the chart on both limbs) with one correction: under the bar of row 2 and in row 3 (the plate of 13.8 mm2 that X3 left out), the sheet now follows the face of the flank measured at the air (it lifts 20-40 voxels off the lamella below, which X3 followed) down to the foot of the fold, then the lower limb; this part was placed in the chart of X3 by a harmonic map tied to X3 all around, and the whole was re-flattened (as-rigid-as-possible on the 3-D triangles, rows of X3 kept as fibre lines, lower limb far from the hinge held). Mesh node (i, j) = image pixel (4 i, 4 j); 1 image pixel = 1 voxel = 9.362 um.",
+ "audit": {
+  "mesh_nodes": [
+   971,
+   1354
+  ],
+  "step_voxels": 4,
+  "valid_nodes": 560619,
+  "quads": 556322,
+  "nominal_mm2": 780.16,
+  "area3d_mm2": 780.477,
+  "edge_stretch_along_rows_q1_5_25_50_75_95_99": [
+   0.8725,
+   0.9518,
+   0.9905,
+   1.003,
+   1.0142,
+   1.0495,
+   1.0936
+  ],
+  "edge_stretch_along_columns_q1_5_25_50_75_95_99": [
+   0.9178,
+   0.9612,
+   0.9883,
+   0.9979,
+   1.0098,
+   1.0452,
+   1.0966
+  ],
+  "frac_edges_outside_20pct": 0.00228,
+  "frac_edges_outside_10pct": 0.018383,
+  "frac_edges_outside_5pct": 0.085743,
+  "nodes_removed_as_not_flattenable_border_seams": 11286,
+  "nodes_replaced_by_interpolation_small_folds": 0
+ }
+}

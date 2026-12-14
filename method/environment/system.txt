@@ -1,0 +1,9 @@
+Python 3.14.7
+Linux 5.15.0-198-generic x86_64
+NVIDIA RTX A6000, 595.99.02
+torch 2.13.0+cu130 cuda 13.0
+total 8
+drwxr-xr-x  2 pommeret grplips   29 Nov 10 12:48 .
+drwxr-xr-x 14 pommeret grplips  283 Nov 10 14:56 ..
+-rwxr-xr-x  1 pommeret grplips 5273 Nov 10 12:48 flatboi
+75b5dbeec0fa25b2553468d0f10c95dc8d6167a216b307db8eb33e33127bc919  /workdir/pommeret/ink0306/prix_out/fable0358_2/vcbin/flatboi

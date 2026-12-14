@@ -1,0 +1,26 @@
+{
+ "model": "reader_v3",
+ "surface": "fable0358_geom PHerc0358_siteB_X5b_geom_tout_y_compris_non_soutenu.tifxyz",
+ "chart_shape": [
+  6573,
+  8201
+ ],
+ "target_um": 9.362,
+ "depth": 17,
+ "tta": "mirror4",
+ "passes": {
+  "read": {
+   "seconds": 57.99431037902832,
+   "tiles": 1082,
+   "mean": 0.2941519021987915,
+   "p99": 0.7215686440467834
+  },
+  "reversed": {
+   "seconds": 56.60154581069946,
+   "tiles": 1082,
+   "mean": 0.28173261880874634,
+   "p99": 0.43529412150382996
+  }
+ },
+ "note": "chart = mesh nodes x4 bilinear (1 px = 1 voxel), normals from mesh derivatives, oriented like the X5c chart (median dot 0.9997 on the overlap); read = same plane convention as modeles_zone run_one"
+}
